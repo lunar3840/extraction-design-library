@@ -333,3 +333,5 @@ body>aside nav button.active[data-arc-icon]::after,.sidebar .dataset-button.sele
 [data-theme=white] ::-webkit-scrollbar-thumb{background-color:#98aab8}
 [data-theme=white] :is(button,a,input,select,textarea,summary,tr):focus-visible{outline-color:#426e8c}
 @media(max-width:540px){.shared-tools{width:100%;justify-content:space-between;gap:8px;flex-wrap:wrap}.shared-theme-switch{height:34px;padding:2px}.shared-theme-switch button{padding:0 9px;font-size:9px}[data-theme=white] .shared-footer,[data-theme=white] .app-footer{background:rgba(244,248,246,.96)}}
+
+@media(max-width:650px){.compare img,.additional-evidence img{max-width:100%;height:auto}article pre{max-width:100%;overflow-x:auto}}
