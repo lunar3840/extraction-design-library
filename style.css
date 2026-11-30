@@ -27,3 +27,9 @@ dialog{border:1px solid #ffffff40;border-radius:26px;background:rgba(64,80,94,.9
 
 .intro .intro-guide{margin-top:10px;padding:10px 14px;border:1px solid var(--border);border-radius:13px;background:#ffffff0b;font-size:12px}
 .intro .intro-guide b{color:var(--text)}
+
+/* 처음 방문자용 대표 주제 바로가기 */
+.intro-featured{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.intro-featured-label{font-size:12px;font-weight:600;opacity:.75;margin-right:4px}
+.intro-featured button{font-size:12px;text-align:left}
+.intro-featured button small{display:block;font-size:11px;opacity:.7;margin-top:2px}
