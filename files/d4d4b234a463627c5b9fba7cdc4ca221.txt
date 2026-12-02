@@ -1,0 +1,7 @@
+prop_2             differing >8/255: 0.032%  >2/255: 0.073%  max=72  mean=0.007
+close_open         differing >8/255: 0.103%  >2/255: 0.278%  max=112  mean=0.035
+moss_wall_s        differing >8/255: 0.053%  >2/255: 0.137%  max=119  mean=0.016
+veg_bush_close     differing >8/255: 0.090%  >2/255: 0.239%  max=143  mean=0.029
+tree_1             differing >8/255: 0.089%  >2/255: 0.244%  max=121  mean=0.022
+moss_clinic        differing >8/255: 0.141%  >2/255: 0.208%  max=106  mean=0.024
+pilot_block        differing >8/255: 0.717%  >2/255: 1.190%  max=75  mean=0.168
