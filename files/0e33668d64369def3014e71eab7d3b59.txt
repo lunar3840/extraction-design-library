@@ -1,0 +1,290 @@
+# A맵 v7 가벼운 도심 요소 — 배치 데이터 제안 (계획, Unity 미적용)
+# 입력: A_MAP_REPLAN_V7_LAYOUT.txt 7071e107 + OVERRIDES OVR_k_final2 87114b1e. 좌표 = 도면(x 동쪽, y 남쪽, m). 월드 x = x-260, z = 200-y
+# yaw = 도면 방향각 atan2(dy,dx) (V7PROP·V7DRESS와 같은 방식). face = 판이 바라보는 쪽(도면 방향각). 높이는 땅(레이캐스트) 기준
+# 줄 형식
+#   U;종류;x,y;yaw;구역;충돌체;그림자;메모
+#   UW;종류;x1,y1,h1;x2,y2,h2;처짐;길이   (전선, 포물선 근사 10토막)
+#   UD;종류;...                          (바닥 데칼: 길 겉면 + 2 cm)
+U;busstop;212.00,164.35;0.0;Z3;없음(기본). 의자·기둥에 얇은 충돌체를 줄지는 선택 → 따로 확인;지붕만 켬;face=북쪽(길·카메라 쪽) | variant=가림막형(지붕+깨진 유리 뒤판+의자) | size=4.5 x 1.6 x 2.7 m | back=중정비동 울타리 선(y 165.2)에 붙임
+U;busstop_pole;105.85,156.56;1.3;Z2;없음;켬;variant=표지 기둥형(정류장 표지판+노선 안내판, 의자 없음) | size=기둥 0.12 m, 판 0.6 x 0.9 m @2.2 m
+U;pole;15.80,172.74;-28.6;Z1;없음;켬;line=중앙로 | s=10.0 | offset=6.3 | lamp=False | transformer=False | lean=1.5 | arm_dir=-118.6
+U;pole;43.67,163.81;-8.2;Z1;없음;켬;line=중앙로 | s=42.0 | offset=6.3 | lamp=True | transformer=False | lean=-1.8 | arm_dir=-98.2
+U;pole;75.34,159.22;-8.2;Z1;없음;켬;line=중앙로 | s=74.0 | offset=6.3 | lamp=False | transformer=True | lean=-1.3 | arm_dir=-98.2
+U;pole;109.07,156.63;1.3;Z2;없음;켬;line=중앙로 | s=109.0 | offset=6.3 | lamp=True | transformer=False | lean=-0.9 | arm_dir=-88.7
+U;pole;141.06,157.39;1.3;Z3;없음;켬;line=중앙로 | s=141.0 | offset=6.3 | lamp=False | transformer=False | lean=-1.7 | arm_dir=-88.7
+U;pole;173.05,158.14;1.3;Z3;없음;켬;line=중앙로 | s=173.0 | offset=6.3 | lamp=True | transformer=True | lean=1.6 | arm_dir=-88.7
+U;pole;204.68,160.08;4.1;Z3;없음;켬;line=중앙로 | s=205.0 | offset=6.3 | lamp=False | transformer=False | lean=-1.5 | arm_dir=-85.9
+U;pole;236.60,162.36;4.1;Z3;없음;켬;line=중앙로 | s=237.0 | offset=6.3 | lamp=True | transformer=False | lean=-1.6 | arm_dir=-85.9
+U;pole;269.02,163.30;0.0;Z3;없음;켬;line=중앙로 | s=269.0 | offset=6.3 | lamp=False | transformer=True | lean=0.1 | arm_dir=-90.0
+U;pole;301.02,163.30;0.0;Z3;없음;켬;line=중앙로 | s=301.0 | offset=6.3 | lamp=True | transformer=False | lean=1.6 | arm_dir=-90.0
+U;pole;333.90,161.40;-9.5;Z3;없음;켬;line=중앙로 | s=333.0 | offset=6.3 | lamp=False | transformer=False | lean=0.8 | arm_dir=-99.5
+U;pole;317.30,142.79;-87.6;Z3;없음;켬;line=북문 도로 | s=14.0 | offset=5.3 | lamp=False | transformer=False | lean=0.7 | arm_dir=2.4
+U;pole;318.58,112.81;-87.6;Z4;없음;켬;line=북문 도로 | s=44.0 | offset=5.3 | lamp=False | transformer=False | lean=1.0 | arm_dir=2.4
+U;pole;317.75,86.27;-92.3;Z4;없음;켬;line=북문 도로 | s=71.0 | offset=5.3 | lamp=False | transformer=True | lean=-0.8 | arm_dir=-2.3
+U;pole;316.70,56.08;-90.0;Z4;없음;켬;line=북문 도로 | s=101.0 | offset=5.3 | lamp=False | transformer=False | lean=0.2 | arm_dir=0.0
+U;pole;316.70,26.08;-90.0;Z4;없음;켬;line=북문 도로 | s=131.0 | offset=5.3 | lamp=False | transformer=False | lean=0.2 | arm_dir=0.0
+U;pole;330.78,143.73;-76.0;Z3;없음;켬;line=동쪽 도로 | s=15.0 | offset=5.3 | lamp=False | transformer=False | lean=0.1 | arm_dir=-166.0
+U;pole;343.04,123.45;-30.6;Z5;없음;켬;line=동쪽 도로 | s=45.0 | offset=5.3 | lamp=False | transformer=False | lean=0.6 | arm_dir=-120.6
+U;pole;368.61,116.81;-1.7;Z5;없음;켬;line=동쪽 도로 | s=75.0 | offset=5.3 | lamp=False | transformer=True | lean=-1.9 | arm_dir=-91.7
+U;pole;401.60,115.84;-1.7;Z5;없음;켬;line=동쪽 도로 | s=108.0 | offset=5.3 | lamp=False | transformer=False | lean=1.1 | arm_dir=-91.7
+U;pole;430.80,116.49;6.1;Z5;없음;켬;line=동쪽 도로 | s=138.0 | offset=5.3 | lamp=False | transformer=False | lean=-0.2 | arm_dir=-83.9
+U;pole;460.63,119.68;6.1;Z5;없음;켬;line=동쪽 도로 | s=168.0 | offset=5.3 | lamp=False | transformer=True | lean=2.0 | arm_dir=-83.9
+U;pole;88.66,191.96;88.5;Z2;없음;켬;line=작업장 거리 골목 | s=6.0 | offset=1.3 | lamp=False | transformer=False | lean=-2.0 | arm_dir=178.5
+U;pole;89.39,219.95;88.5;Z2;없음;켬;line=작업장 거리 골목 | s=34.0 | offset=1.3 | lamp=False | transformer=False | lean=1.5 | arm_dir=178.5
+U;pole;90.63,247.90;87.3;Z2;없음;켬;line=작업장 거리 골목 | s=62.0 | offset=1.3 | lamp=False | transformer=True | lean=-0.2 | arm_dir=177.3
+U;pole;14.28,283.58;-4.1;Z7;없음;켬;line=B3 사택 마을 길 | s=10.0 | offset=4.3 | lamp=False | transformer=False | lean=-0.8 | arm_dir=-94.1
+U;pole;42.21,281.58;-4.1;Z7;없음;켬;line=B3 사택 마을 길 | s=38.0 | offset=4.3 | lamp=False | transformer=False | lean=1.2 | arm_dir=-94.1
+U;pole;69.68,281.63;1.9;Z7;없음;켬;line=B3 사택 마을 길 | s=66.0 | offset=5.3 | lamp=False | transformer=True | lean=-1.0 | arm_dir=-88.1
+U;pole;34.26,71.65;-5.0;Z6;없음;켬;line=B1 진입로 | s=30.0 | offset=4.3 | lamp=False | transformer=False | lean=1.5 | arm_dir=-95.0
+U;sign_direction;34.41,164.84;-8.2;Z1;없음;켬(기둥·판);face=-98.2 | road=main_street | note=방향 안내(녹색, 2기둥, 판 3.2 x 1.4 m @2.6 m): 산업단지 입구 — 글자 흐리게
+U;sign_direction;161.87,157.58;1.3;Z3;없음;켬(기둥·판);face=-88.7 | road=main_street | note=방향 안내(녹색, 2기둥, 판이 길 위로 넘어오지 않게): 교차로 앞
+U;sign_direction;318.06,132.09;92.4;Z4;없음;켬(기둥·판);face=2.4 | road=north_gate_road | note=방향 안내(녹색): 북문·출하장
+U;sign_small;112.87,156.42;1.3;Z2;없음;켬(기둥·판);face=-88.7 | road=main_street | note=주의 표지(삼각): 서행 — 작업장 거리 입구
+U;sign_small;178.73,171.83;86.4;Z3;없음;켬(기둥·판);face=-3.6 | road=hall_west_ns | note=주의 표지(삼각): 대형차 통행 — 교차로 남서
+U;sign_small;245.59,162.70;4.1;Z3;없음;켬(기둥·판);face=-85.9 | road=main_street | note=규제 표지(원형): 속도 제한 30 — 중정비동 앞
+U;sign_small;304.00,164.00;0.0;Z3;없음;켬(기둥·판);face=-90.0 | road=main_street | note=안내 표지(파란 사각): 횡단보도
+U;shop_sign;94.35,165.59;-2.0;Z2;없음;끔;face=-92.0 | visible=0.85 | building=W07 | size=8.0 m, 3.0~3.9 m 높이 | note=가로 간판(바랜 글자, 읽히지 않게)
+U;shutter;101.94,165.33;-2.0;Z2;없음;끔;face=-92.0 | visible=0.85 | building=W07 | size=3.0 m, 0.0~2.6 m 높이 | note=내린 셔터(녹, 낙서 조금) — 창 하나를 덮음, 문은 그대로
+U;ac_unit;86.76,165.85;-2.0;Z2;없음;끔;face=-92.0 | visible=0.85 | building=W07 | size=0.9 m, 2.4~3.1 m 높이 | note=실외기(벽걸이 받침대)
+U;ac_unit;99.18,165.42;-2.0;Z2;없음;끔;face=-92.0 | visible=0.85 | building=W07 | size=0.9 m, 2.4~3.1 m 높이 | note=실외기(벽걸이 받침대)
+U;vending;105.96,165.19;-2.0;Z2;필요 여부 따로 확인(0.9 x 0.75 m 상자, 벽에서 0.75 m만 나옴);켬;face=-92.0 | visible=0.85 | building=W07 | size=0.9 m, 0.0~1.9 m 높이 | note=자판기(불 꺼짐, 깨진 앞판) — 벽에 붙임
+U;shop_sign_vertical;107.09,166.22;88.0;Z2;없음;끔;face=-2.0 | visible=0.53 | building=W07 | size=0.6 m, 2.6~5.0 m 높이 | note=세로 돌출 간판(0.7 m 튀어나옴)
+U;shutter;31.55,296.56;3.0;Z7;없음;끔;face=-87.0 | visible=0.89 | building=S01 | size=4.0 m, 0.0~2.6 m 높이 | note=구멍가게 셔터(반쯤 올라감)
+U;shop_sign;31.55,296.56;3.0;Z7;없음;끔;face=-87.0 | visible=0.89 | building=S01 | size=6.0 m, 2.8~3.5 m 높이 | note=구멍가게 간판(바랜 글자)
+U;ac_unit;38.48,296.92;3.0;Z7;없음;끔;face=-87.0 | visible=0.89 | building=S01 | size=0.9 m, 2.3~3.0 m 높이 | note=실외기(벽걸이)
+U;vending;22.73,296.09;3.0;Z7;필요 여부 따로 확인(벽에서 0.75 m);켬;face=-87.0 | visible=0.89 | building=S01 | size=0.9 m, 0.0~1.9 m 높이 | note=자판기(쓰러지지 않은 채 녹슴) — 벽에 붙임
+U;banner;34.15,191.94;-4.0;Z1;없음;끔;face=-94.0 | visible=0.83 | size=5.0 x 0.9 m, 아래 1.2 m | note=현수막 '공장 임대·매매'(글자 흐림) — 서쪽 블록 북쪽 담
+U;banner;151.75,186.17;-1.0;Z3;없음;끔;face=-91.0 | visible=0.86 | size=5.0 x 0.9 m, 아래 1.2 m | note=현수막 '부지 분양'(글자 흐림) — 동쪽 블록 북쪽 담
+U;banner;85.71,211.17;86.1;Z2;없음;끔;face=-3.9 | visible=0.56 | size=5.0 x 0.9 m, 아래 1.2 m | note=현수막 '안전 제일'(글자 흐림) — 작업장 거리 골목 쪽
+U;banner;416.48,126.54;3.0;Z5;없음;끔;face=-87.0 | visible=0.89 | size=5.0 x 0.9 m, 아래 1.2 m | note=현수막 '출하장 공사 중'(글자 흐림) — 출하 야드 북쪽 담
+U;fence_skin;350.82,123.10;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;354.81,123.31;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;358.81,123.52;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;362.80,123.73;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;366.80,123.93;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;370.79,124.14;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;374.79,124.35;3.0;Z5;없음(담이 이미 막음);끔;face=-87.0 | visible=0.89 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판(흰·하늘색 철판, 바랜 로고) — 출하 야드 북서 담
+U;fence_skin;22.17,192.77;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;26.16,192.49;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;30.15,192.20;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;34.14,191.92;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;38.13,191.64;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;42.12,191.36;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;fence_skin;46.11,191.07;-4.0;Z1;없음(담이 이미 막음);끔;face=-94.0 | visible=0.83 | size=4.0 x 3.0 m 판 1장(담 2.4 m 위로 0.6 m) | note=공사 펜스 겉판 — 서쪽 블록 북쪽 담(B2에서 보임)
+U;container_office;412.62,116.88;0.3;Z5;새로 없음(기존 컨테이너 것 그대로);끔(겉판);target=V7DRESS tall00 ShippingContainer | note=동쪽 도로 컨테이너 → 현장 사무소 겉치장(창 2·문 1·실외기 1·작은 간판)
+U;container_office;163.15,352.64;103.6;Z8;새로 없음(기존 컨테이너 것 그대로);끔(겉판);target=V7DRESS tall11 ShippingContainer | note=B4 쪽 도로 컨테이너 → 현장 사무소 겉치장(창 2·문 1·실외기 1·작은 간판)
+U;billboard;51.80,170.41;-8.2;Z1;없음(기둥 2개 0.3 m — 따로 확인 가능);켬;face=-98.2 | note=야립 광고판(2기둥, 판 6 x 3 m @4~7 m, 빛바랜 '산업단지 분양' 광고)
+U;guardrail;128.50,376.75;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;132.46,376.18;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;136.42,375.62;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;140.38,375.05;-8.0;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;144.34,374.49;-8.0;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;170.50,370.75;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;174.46,370.18;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;178.42,369.62;-8.3;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;182.37,369.03;-8.5;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+U;guardrail;186.33,368.43;-8.5;Z8;없음(기존 보이지 않는 물가 막이와 같은 선에 둘 것 — Unity에서 막이 위치 확인);끔;note=가드레일 4 m(W형, 녹·찌그러짐) — 수로 북쪽 둑 물가 막이 선
+UW;고압선;15.80,172.74,8.6;43.67,163.81,8.6;0.93;29.3
+UW;고압선;15.80,172.74,8.6;43.67,163.81,8.6;0.93;29.3
+UW;통신선;15.80,172.74,6.8;43.67,163.81,6.8;0.93;29.3
+UW;고압선;43.67,163.81,8.6;75.34,159.22,8.6;1.00;32.0
+UW;고압선;43.67,163.81,8.6;75.34,159.22,8.6;1.00;32.0
+UW;통신선;43.67,163.81,6.8;75.34,159.22,6.8;1.00;32.0
+UW;고압선;75.34,159.22,8.6;109.07,156.63,8.6;1.05;33.8
+UW;고압선;75.34,159.22,8.6;109.07,156.63,8.6;1.05;33.8
+UW;통신선;75.34,159.22,6.8;109.07,156.63,6.8;1.05;33.8
+UW;고압선;109.07,156.63,8.6;141.06,157.39,8.6;1.00;32.0
+UW;고압선;109.07,156.63,8.6;141.06,157.39,8.6;1.00;32.0
+UW;통신선;109.07,156.63,6.8;141.06,157.39,6.8;1.00;32.0
+UW;고압선;141.06,157.39,8.6;173.05,158.14,8.6;1.00;32.0
+UW;고압선;141.06,157.39,8.6;173.05,158.14,8.6;1.00;32.0
+UW;통신선;141.06,157.39,6.8;173.05,158.14,6.8;1.00;32.0
+UW;고압선;173.05,158.14,8.6;204.68,160.08,8.6;0.99;31.7
+UW;고압선;173.05,158.14,8.6;204.68,160.08,8.6;0.99;31.7
+UW;통신선;173.05,158.14,6.8;204.68,160.08,6.8;0.99;31.7
+UW;고압선;204.68,160.08,8.6;236.60,162.36,8.6;1.00;32.0
+UW;고압선;204.68,160.08,8.6;236.60,162.36,8.6;1.00;32.0
+UW;통신선;204.68,160.08,6.8;236.60,162.36,6.8;1.00;32.0
+UW;고압선;236.60,162.36,8.6;269.02,163.30,8.6;1.01;32.4
+UW;고압선;236.60,162.36,8.6;269.02,163.30,8.6;1.01;32.4
+UW;통신선;236.60,162.36,6.8;269.02,163.30,6.8;1.01;32.4
+UW;고압선;269.02,163.30,8.6;301.02,163.30,8.6;1.00;32.0
+UW;고압선;269.02,163.30,8.6;301.02,163.30,8.6;1.00;32.0
+UW;통신선;269.02,163.30,6.8;301.02,163.30,6.8;1.00;32.0
+UW;고압선;301.02,163.30,8.6;333.90,161.40,8.6;1.02;32.9
+UW;고압선;301.02,163.30,8.6;333.90,161.40,8.6;1.02;32.9
+UW;통신선;301.02,163.30,6.8;333.90,161.40,6.8;1.02;32.9
+UW;고압선;317.30,142.79,8.6;318.58,112.81,8.6;0.95;30.0
+UW;고압선;317.30,142.79,8.6;318.58,112.81,8.6;0.95;30.0
+UW;통신선;317.30,142.79,6.8;318.58,112.81,6.8;0.95;30.0
+UW;고압선;318.58,112.81,8.6;317.75,86.27,8.6;0.86;26.6
+UW;고압선;318.58,112.81,8.6;317.75,86.27,8.6;0.86;26.6
+UW;통신선;318.58,112.81,6.8;317.75,86.27,6.8;0.86;26.6
+UW;고압선;317.75,86.27,8.6;316.70,56.08,8.6;0.96;30.2
+UW;고압선;317.75,86.27,8.6;316.70,56.08,8.6;0.96;30.2
+UW;통신선;317.75,86.27,6.8;316.70,56.08,6.8;0.96;30.2
+UW;고압선;316.70,56.08,8.6;316.70,26.08,8.6;0.95;30.0
+UW;고압선;316.70,56.08,8.6;316.70,26.08,8.6;0.95;30.0
+UW;통신선;316.70,56.08,6.8;316.70,26.08,6.8;0.95;30.0
+UW;고압선;330.78,143.73,8.6;343.04,123.45,8.6;0.79;23.7
+UW;고압선;330.78,143.73,8.6;343.04,123.45,8.6;0.79;23.7
+UW;통신선;330.78,143.73,6.8;343.04,123.45,6.8;0.79;23.7
+UW;고압선;343.04,123.45,8.6;368.61,116.81,8.6;0.86;26.4
+UW;고압선;343.04,123.45,8.6;368.61,116.81,8.6;0.86;26.4
+UW;통신선;343.04,123.45,6.8;368.61,116.81,6.8;0.86;26.4
+UW;고압선;368.61,116.81,8.6;401.60,115.84,8.6;1.03;33.0
+UW;고압선;368.61,116.81,8.6;401.60,115.84,8.6;1.03;33.0
+UW;통신선;368.61,116.81,6.8;401.60,115.84,6.8;1.03;33.0
+UW;고압선;401.60,115.84,8.6;430.80,116.49,8.6;0.93;29.2
+UW;고압선;401.60,115.84,8.6;430.80,116.49,8.6;0.93;29.2
+UW;통신선;401.60,115.84,6.8;430.80,116.49,6.8;0.93;29.2
+UW;고압선;430.80,116.49,8.6;460.63,119.68,8.6;0.95;30.0
+UW;고압선;430.80,116.49,8.6;460.63,119.68,8.6;0.95;30.0
+UW;통신선;430.80,116.49,6.8;460.63,119.68,6.8;0.95;30.0
+UW;고압선;88.66,191.96,8.6;89.39,219.95,8.6;0.90;28.0
+UW;고압선;88.66,191.96,8.6;89.39,219.95,8.6;0.90;28.0
+UW;통신선;88.66,191.96,6.8;89.39,219.95,6.8;0.90;28.0
+UW;고압선;89.39,219.95,8.6;90.63,247.90,8.6;0.90;28.0
+UW;고압선;89.39,219.95,8.6;90.63,247.90,8.6;0.90;28.0
+UW;통신선;89.39,219.95,6.8;90.63,247.90,6.8;0.90;28.0
+UW;고압선;14.28,283.58,8.6;42.21,281.58,8.6;0.90;28.0
+UW;고압선;14.28,283.58,8.6;42.21,281.58,8.6;0.90;28.0
+UW;통신선;14.28,283.58,6.8;42.21,281.58,6.8;0.90;28.0
+UW;고압선;42.21,281.58,8.6;69.68,281.63,8.6;0.89;27.5
+UW;고압선;42.21,281.58,8.6;69.68,281.63,8.6;0.89;27.5
+UW;통신선;42.21,281.58,6.8;69.68,281.63,6.8;0.89;27.5
+UW;고압선(교차로 건넘);333.90,161.40,8.6;317.30,142.79,8.6;0.95;24.9
+UW;통신선(교차로 건넘);333.90,161.40,6.8;317.30,142.79,6.8;0.95;24.9
+UW;고압선(교차로 건넘);333.90,161.40,8.6;330.78,143.73,8.6;0.74;17.9
+UW;통신선(교차로 건넘);333.90,161.40,6.8;330.78,143.73,6.8;0.74;17.9
+UW;통신선(골목으로);75.34,159.22,6.8;88.66,191.96,6.8;1.61;35.3
+UW;저압선(골목으로);75.34,159.22,8.6;88.66,191.96,8.6;1.26;35.3
+UW;인입선 W07;109.07,156.63,6.8;96.00,165.40,3.6;0.35;15.7
+UW;인입선 S01;42.21,281.58,6.8;31.00,296.40,3.4;0.35;18.6
+UW;인입선 W02;90.63,247.90,6.8;85.00,244.50,4.2;0.30;6.6
+UW;맵 밖에서 들어오는 선;15.80,172.74,8.6;4.00,173.74,8.6;0.40;11.8
+UW;맵 밖에서 들어오는 선;15.80,172.74,6.8;4.00,174.24,6.8;0.40;11.9
+UW;맵 밖에서 들어오는 선;34.26,71.65,8.6;4.00,72.65,8.6;0.40;30.3
+UW;맵 밖에서 들어오는 선;34.26,71.65,6.8;4.00,73.15,6.8;0.40;30.3
+UW;맵 밖에서 들어오는 선;14.28,283.58,8.6;4.00,284.58,8.6;0.40;10.3
+UW;맵 밖에서 들어오는 선;14.28,283.58,6.8;4.00,285.08,6.8;0.40;10.4
+UW;맵 밖으로 나가는 선;316.70,26.08,8.6;315.70,4.00,8.6;0.40;22.1
+UD;crosswalk;main_street;101.04,150.14;dir=1.3;depth=4.0;width=9.0;stripes=10;Z2;작업장 거리 입구 앞
+UD;stopline;main_street;96.49,152.54;dir=1.3;length=4.7;Z2
+UD;crosswalk;main_street;171.00,151.79;dir=1.3;depth=4.0;width=9.0;stripes=10;Z3;교차로 서쪽(중앙로)
+UD;stopline;main_street;166.45,154.18;dir=1.3;length=4.7;Z3
+UD;crosswalk;main_street;310.00,157.00;dir=0.0;depth=4.0;width=9.0;stripes=10;Z3;북문 교차로 서쪽(중앙로)
+UD;stopline;main_street;305.50,159.50;dir=0.0;length=4.7;Z3
+UD;crosswalk;hall_west_ns;182.69,163.00;dir=86.4;depth=4.0;width=6.0;stripes=6;Z3;교차로 남쪽(중정비동 서쪽 도로)
+UD;stopline;hall_west_ns;184.71,167.38;dir=86.4;length=3.2;Z3
+UD;centerline_double;main_street;16.97,164.93;19.53,163.53;Z1
+UD;centerline_double;main_street;20.49,163.01;23.02,161.63;Z1
+UD;centerline_double;main_street;23.79,161.21;26.30,159.96;Z1
+UD;centerline_double;main_street;27.21,159.82;30.25,159.38;Z1
+UD;centerline_double;main_street;31.81,159.16;36.95,158.41;Z1
+UD;centerline_double;main_street;38.07,158.25;43.65,157.44;Z1
+UD;centerline_double;main_street;44.16,157.37;49.46,156.60;Z1
+UD;centerline_double;main_street;75.82,152.78;80.71,152.07;Z1
+UD;centerline_double;main_street;81.57,151.95;85.87,151.32;Z2
+UD;centerline_double;main_street;86.38,151.25;88.99,150.87;Z2
+UD;centerline_double;main_street;89.59,150.78;94.43,150.08;Z2
+UD;centerline_double;main_street;105.70,150.25;110.23,150.36;Z2
+UD;centerline_double;main_street;110.93,150.37;115.46,150.48;Z2
+UD;centerline_double;main_street;116.06,150.50;121.47,150.62;Z2
+UD;centerline_double;main_street;122.40,150.64;127.02,150.75;Z2
+UD;centerline_double;main_street;128.81,150.80;132.68,150.89;Z3
+UD;centerline_double;main_street;134.43,150.93;140.09,151.06;Z3
+UD;centerline_double;main_street;141.28,151.09;144.41,151.16;Z3
+UD;centerline_double;main_street;145.38,151.19;148.73,151.26;Z3
+UD;centerline_double;main_street;150.62,151.31;155.25,151.42;Z3
+UD;centerline_double;main_street;155.77,151.43;160.39,151.54;Z3
+UD;centerline_double;main_street;161.56,151.57;167.47,151.71;Z3
+UD;centerline_double;main_street;192.69,152.91;197.06,153.22;Z3
+UD;centerline_double;main_street;197.72,153.27;202.04,153.57;Z3
+UD;centerline_double;main_street;202.48,153.61;205.48,153.82;Z3
+UD;centerline_double;main_street;206.40,153.89;210.58,154.18;Z3
+UD;centerline_double;main_street;211.91,154.28;216.53,154.61;Z3
+UD;centerline_double;main_street;218.25,154.73;222.65,155.05;Z3
+UD;centerline_double;main_street;224.34,155.17;228.94,155.50;Z3
+UD;centerline_double;main_street;230.43,155.60;233.46,155.82;Z3
+UD;centerline_double;main_street;233.94,155.85;238.14,156.15;Z3
+UD;centerline_double;main_street;239.37,156.24;242.08,156.43;Z3
+UD;centerline_double;main_street;242.94,156.50;247.85,156.85;Z3
+UD;centerline_double;main_street;248.53,156.89;252.15,157.00;Z3
+UD;centerline_double;main_street;253.04,157.00;256.65,157.00;Z3
+UD;centerline_double;main_street;257.85,157.00;260.38,157.00;Z3
+UD;centerline_double;main_street;261.56,157.00;264.47,157.00;Z3
+UD;centerline_double;main_street;265.03,157.00;268.46,157.00;Z3
+UD;centerline_double;main_street;269.59,157.00;274.97,157.00;Z3
+UD;centerline_double;main_street;276.40,157.00;280.58,157.00;Z3
+UD;centerline_double;main_street;281.80,157.00;286.81,157.00;Z3
+UD;centerline_double;main_street;288.66,157.00;294.58,157.00;Z3
+UD;centerline_double;main_street;296.08,157.00;300.19,157.00;Z3
+UD;centerline_double;main_street;301.27,157.00;303.82,157.00;Z3
+UD;centerline_double;main_street;331.44,155.43;334.08,154.99;Z3
+UD;centerline;north_gate_road;322.00,21.21;322.00,26.57;Z4
+UD;centerline;north_gate_road;322.00,28.13;322.00,33.82;Z4
+UD;centerline;north_gate_road;322.00,35.79;322.00,40.96;Z4
+UD;centerline;north_gate_road;322.00,42.41;322.00,47.14;Z4
+UD;centerline;north_gate_road;322.00,48.52;322.00,53.27;Z4
+UD;centerline;north_gate_road;322.00,54.75;322.01,60.26;Z4
+UD;centerline;north_gate_road;322.05,61.29;322.24,65.99;Z4
+UD;centerline;north_gate_road;322.27,66.71;322.39,69.65;Z4
+UD;centerline;north_gate_road;322.42,70.43;322.54,73.47;Z4
+UD;centerline;north_gate_road;322.60,74.97;322.80,80.07;Z4
+UD;centerline;north_gate_road;322.86,81.55;322.97,84.36;Z4
+UD;centerline;north_gate_road;323.02,85.61;323.21,90.13;Z4
+UD;centerline;north_gate_road;323.28,91.90;323.49,97.13;Z4
+UD;centerline;north_gate_road;323.52,97.91;323.64,100.99;Z4
+UD;centerline;north_gate_road;323.71,102.67;323.90,107.51;Z4
+UD;centerline;north_gate_road;323.94,108.52;323.88,112.92;Z4
+UD;centerline;north_gate_road;323.85,113.46;323.67,117.66;Z4
+UD;centerline;north_gate_road;323.65,118.32;323.50,121.67;Z4
+UD;centerline;north_gate_road;323.47,122.34;323.31,126.26;Z4
+UD;centerline;north_gate_road;323.24,127.78;323.07,131.93;Z4
+UD;centerline;north_gate_road;323.02,133.12;322.82,137.74;Z4
+UD;centerline;north_gate_road;322.78,138.77;322.59,143.04;Z4
+UD;centerline;east_road;324.43,147.30;325.70,142.20;Z3
+UD;centerline;east_road;326.03,140.89;326.78,137.87;Z3
+UD;centerline;east_road;327.03,136.87;327.68,134.27;Z4
+UD;centerline;east_road;328.00,132.99;328.77,129.93;Z4
+UD;centerline;east_road;329.23,128.07;329.85,125.60;Z4
+UD;centerline;east_road;330.47,124.72;334.12,122.57;Z4
+UD;centerline;east_road;335.57,121.71;339.42,119.44;Z4
+UD;centerline;east_road;339.91,119.14;344.33,116.53;Z5
+UD;centerline;east_road;345.11,116.07;350.01,113.17;Z5
+UD;centerline;east_road;351.48,112.31;356.95,111.85;Z5
+UD;centerline;east_road;357.59,111.84;361.49,111.72;Z5
+UD;centerline;east_road;362.82,111.68;366.64,111.57;Z5
+UD;centerline;east_road;367.49,111.54;373.44,111.37;Z5
+UD;centerline;east_road;374.79,111.33;379.51,111.19;Z5
+UD;centerline;east_road;380.37,111.17;384.18,111.05;Z5
+UD;centerline;east_road;385.02,111.03;387.74,110.95;Z5
+UD;centerline;east_road;389.46,110.90;392.70,110.80;Z5
+UD;centerline;east_road;393.39,110.78;397.85,110.65;Z5
+UD;centerline;east_road;398.49,110.63;403.69,110.48;Z5
+UD;centerline;east_road;404.69,110.45;409.06,110.32;Z5
+UD;centerline;east_road;411.05,110.26;413.73,110.18;Z5
+UD;centerline;east_road;414.59,110.16;417.69,110.07;Z5
+UD;centerline;east_road;418.68,110.04;423.63,110.39;Z5
+UD;centerline;east_road;424.30,110.46;429.13,110.98;Z5
+UD;centerline;east_road;430.30,111.10;434.26,111.53;Z5
+UD;centerline;east_road;435.82,111.70;440.63,112.21;Z5
+UD;centerline;east_road;441.89,112.35;444.49,112.62;Z5
+UD;centerline;east_road;445.01,112.68;450.29,113.25;Z5
+UD;centerline;east_road;450.98,113.32;454.03,113.65;Z5
+UD;centerline;east_road;455.02,113.75;458.63,114.14;Z5
+UD;centerline;east_road;459.39,114.22;464.16,114.73;Z5
+UD;centerline;east_road;465.71,114.90;471.12,115.48;Z5
+UD;manhole;31.20,161.47;-;Z1
+UD;manhole;82.04,149.66;-;Z2
+UD;manhole;134.16,153.12;-;Z3
+UD;manhole;194.32,150.82;-;Z3
+UD;manhole;237.89,158.34;-;Z3
+UD;manhole;290.02,154.80;-;Z3
+UD;drain;46.39,161.69;dir=-8.2;Z1
+UD;drain;95.33,145.41;dir=1.3;Z2
+UD;drain;145.10,155.78;dir=1.3;Z3
+UD;drain;195.48,148.49;dir=4.1;Z3
+UD;drain;244.70,161.23;dir=4.1;Z3
+UD;drain;295.02,152.40;dir=0.0;Z3
