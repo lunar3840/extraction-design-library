@@ -1,0 +1,15 @@
+PASS 1 v08 at Art/StageA_v08_Rollback
+PASS 1 v08 md5 7fa7c820
+PASS 1 v08 guid 4430aee8
+PASS 1 Resources v08 target free
+PASS 1 StageAV7Switch has v08back
+PASS 2 revert_v08_paths --check
+PASS 3 router backup e3e8e28e
+PASS 3 router differs from the backup only in line 14 (v7)
+PASS 4 v7 in Resources, guid e68b92c3 (md5 bf6835e8)
+PASS 4 Art v7 target free
+PASS 5 tactical backups f69dd6fb 5fcab5fc
+PASS 5 tactical .meta unchanged
+PASS 5 record_1022 copies
+PASS 6 lootchecks reference
+PRECHECK pass=14 fail=0

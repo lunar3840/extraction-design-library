@@ -1,0 +1,13 @@
+A C:/tmp/v7net/claude/pins_run_56/BAKE_PINS.json
+B C:/tmp/v7net/claude/pins_run_57/BAKE_PINS.json
+A meta run run_56 utc 2026-12-04T16:40:16.8810910Z | B meta run run_57 utc 2026-12-04T18:01:25.5707139Z
+counts A: enemies(variants)=209 patrolPointsMade=265 props=233 dressing=95 markers=14 reshapedMeshes=2393 | B: enemies(variants)=209 patrolPointsMade=265 props=233 dressing=95 markers=14 reshapedMeshes=2393
+differences (excluding file hashes): 4
+enemies[G12_04 v2].patrol[0].pos: [31.0761, 1.8624, -5.6173] -> [30.34, 2.04, -2.92]  (moved 2.802 m)
+enemies[G12_04 v2].patrol[1].pos: [31.0761, 1.8624, -5.6173] -> [27.11, 2.04, -2.73]  (moved 4.909 m)
+enemies[G12_04 v2].pos: [31.0761, 1.8624, -5.6173] -> [28.95, 2.04, -3.5]  (moved 3.006 m)
+enemies[G12_04 v2].spawnPlan: [291.076, 205.617] -> [288.95, 203.5]  (moved 3.000 m)
+file BAKE_PINS_h0.bin: 01a82c3c vs 01a82c3c SAME
+file BAKE_PINS_h1.bin: f2cb0776 vs f2cb0776 SAME
+file BAKE_PINS_delta.bin: e844ec51 vs e844ec51 SAME
+file CONFORMED_MESHES.tsv: af0fd114 vs af0fd114 SAME

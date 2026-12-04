@@ -1,0 +1,76 @@
+REGRESSION run_56 (OVR_k_final5 + pin block) vs run_57 (OVR_k_final6 + pin block) — v7 Play candidate, claude-g12 2026-12-05
+files compared by md5 (119 each); differing text files shown with diff, PNG renders differ every run and are not compared
+
+=== APPLY_LOG.txt
+181c181
+< agent D explicit spots: variants set=239 extra patrol points made=265 without slot=0 (modes: STAND 171, LOOP 41, ROUTE 27)
+---
+> agent D explicit spots: variants set=240 extra patrol points made=265 without slot=0 (modes: STAND 172, LOOP 41, ROUTE 27)
+228,229c228,229
+< agent D validation: ok 198, nudged 11, FAILED 0, overlaps 0, patrol problems 0 (SPAWN_VALIDATION.txt)
+< claude-v7save pin dump (hook 1): enemies(variants)=209 patrolPointsMade=265 props=233 dressing=95 markers=14 reshapedMeshes=2393 in 18.0 s (BAKE_PINS.json, CONFORMED_MESHES.tsv, HIERARCHY_AFTER.tsv.gz)
+---
+> agent D validation: ok 199, nudged 10, FAILED 0, overlaps 0, patrol problems 0 (SPAWN_VALIDATION.txt)
+> claude-v7save pin dump (hook 1): enemies(variants)=209 patrolPointsMade=265 props=233 dressing=95 markers=14 reshapedMeshes=2393 in 17.9 s (BAKE_PINS.json, CONFORMED_MESHES.tsv, HIERARCHY_AFTER.tsv.gz)
+
+=== SPAWN_VALIDATION.txt
+8d7
+<   nudged G12_04 v2 1.0 m (body box blocked) plan(292.0,206.0) -> (291.1,205.6)
+13c12
+< spawns: ok as planned 198, nudged 11, FAILED 0 | patrol points moved onto navigation 1, variants with patrol problems 0
+---
+> spawns: ok as planned 199, nudged 10, FAILED 0 | patrol points moved onto navigation 1, variants with patrol problems 0
+
+=== SPAWN_TEST.txt
+83c83
+< t=30.0 captured sim_follow_H6_01 at plan(260.6,342.5) camera=(5.9, 13.5, -133.3)
+---
+> t=30.0 captured sim_follow_H6_01 at plan(260.5,342.5) camera=(5.9, 13.5, -133.3)
+85,86c85,86
+< t=110.0 captured sim_follow_H6_01 at plan(256.2,346.2) camera=(1.5, 13.5, -137.0)
+< t=145.0 captured sim_follow_H6_01 at plan(243.8,349.4) camera=(-10.9, 13.5, -140.2)
+---
+> t=110.0 captured sim_follow_H6_01 at plan(255.9,346.4) camera=(1.3, 13.5, -137.2)
+> t=145.0 captured sim_follow_H6_01 at plan(244.0,349.5) camera=(-10.7, 13.5, -140.3)
+
+=== LOOT_PLACED.txt
+1c1
+< LOOT PLACED (agent J, v7 Play candidate, simulated raid; nothing saved) 2026-12-05T01:41:19.9322027+09:00
+---
+> LOOT PLACED (agent J, v7 Play candidate, simulated raid; nothing saved) 2026-12-05T03:02:28.8961188+09:00
+57c57
+< time 0.3 s
+---
+> time 0.4 s
+
+=== ENCOUNTER_ROSTER.json (jq -S)
+2600,2601c2600,2601
+<             291.08,
+<             205.62
+---
+>             290.34,
+>             202.92
+2604,2605c2604,2605
+<             291.08,
+<             205.62
+---
+>             287.11,
+>             202.73
+2609,2610c2609,2610
+<           291.08,
+<           205.62
+---
+>           288.95,
+>           203.5
+2612c2612
+<         "y": 1.86
+---
+>         "y": 2.04
+
+=== LOOT_BASELINE.json (jq -S)
+2214c2214
+<   "source": "unity run_56 (agent J, measured in the v7 Play candidate)"
+---
+>   "source": "unity run_57 (agent J, measured in the v7 Play candidate)"
+
+=== same md5: WALK_AFTER.txt WALK_BEFORE.txt EXITS_BY_ENTRY.txt EXITS_BY_ENTRY.json LOOT_SITES.txt LOOT_CHIP_CHECK.txt DRESS_PLACED.txt DRESS_MEASURE.txt SIGHT_after.txt SIGHT_before.txt CONFORMED_MESHES.tsv BAKE_PINS_h0.bin BAKE_PINS_h1.bin BAKE_PINS_delta.bin 

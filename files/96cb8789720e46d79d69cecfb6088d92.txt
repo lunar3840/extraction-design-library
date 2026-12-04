@@ -1,0 +1,6 @@
+후보 회귀 — run_55(12-04, v08을 Resources에서 읽음) 대 run_56(12-05, v08을 Art/StageA_v08_Rollback에서 읽음). 같은 OVERRIDES(OVR_k_final5_pin_run 5eeeb965), 같은 v08(7fa7c820).
+- BAKE_PINS.json: meta의 layoutMd5·overridesMd5·v08PrefabMd5 같음. 키 18개 중 17개 같음(enemies, patrolPointsCreated, props, dressing, markers, heights, hierarchy, drones, fights, exit 4종, spawnPoints, conformedMeshes, counts, contactPointsDescribe). reconformSample만 다름: 걸린 시간(seconds 14.216→14.444, estimateAllSeconds 181.8→184.7)뿐.
+- BAKE_PINS_delta/h0/h1.bin, CONFORMED_MESHES.tsv, WALK_AFTER.txt, EXITS_BY_ENTRY.json, SPAWN_VALIDATION.txt, ENCOUNTER_ROSTER.json: md5 같음.
+- HIERARCHY_AFTER.tsv(압축 풀어서): 50322줄 중 1줄 다름 — "Stage A bounded drizzle"(카메라를 따라가는 비 효과) 위치 0.01 m.
+- 다른 차이: 시각·걸린 시간 줄, 모의 출격(SIM_TRACK, 따라가기 사진 위치 0.1~1 m — 매번 다름), 사진 md5(run_54·55·56 셋 다 서로 다름, 렌더링은 매번 다름).
+- 판정: v08을 새 경로에서 읽는 후보가 run_55와 같은 결과를 낸다. 자세한 줄: REGRESSION_run55_vs_run56.txt.
