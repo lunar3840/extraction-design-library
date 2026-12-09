@@ -9,7 +9,7 @@
     try{if(persist)localStorage.setItem(key,theme);}catch{}
     for(const button of document.querySelectorAll('.shared-theme-switch button'))button.setAttribute('aria-pressed',String(button.dataset.themeChoice===theme));
     for(const link of document.querySelectorAll('.shared-tabs a')){
-      try{const url=new URL(link.href,location.href);if(url.origin===location.origin||['https://extraction-design-library-ehoji.ehojin0415.chatgpt.site','https://extraction-balance-editor.ehojin0415.chatgpt.site'].includes(url.origin)){url.searchParams.set('theme',theme);link.href=url.href;}}catch{}
+      try{const url=new URL(link.href,location.href);if(url.origin===location.origin||['https://extraction-design-library-masked.masked-id.chatgpt.site','https://extraction-balance-editor.masked-id.chatgpt.site'].includes(url.origin)){url.searchParams.set('theme',theme);link.href=url.href;}}catch{}
     }
     const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='white'?'#e8edf0':'#182333';
     try{const url=new URL(location.href);url.searchParams.set('theme',theme);history.replaceState(history.state,'',url);}catch{}

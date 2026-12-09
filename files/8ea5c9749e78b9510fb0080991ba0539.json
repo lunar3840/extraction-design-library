@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\ehoji\\Downloads\\edel_eye_cleanup_20261016\\edel_eyes_clean_sclera_v11.blend",
+  "output": "C:\\Users\\masked\\Downloads\\edel_eye_cleanup_20261016\\edel_eyes_clean_sclera_v11.blend",
   "eye_specs": [
     {
       "side": "L",
@@ -60,7 +60,7 @@
       ]
     }
   ],
-  "source": "C:\\Users\\ehoji\\OneDrive\\\ubb38\uc11c\\ChatGPT\\\uc775\uc2a4\ud2b8\ub799\uc158\\outputs\\change_records\\2026-10-16\\edel-eye-sclera-cleanup\\before_live_snapshot.blend",
+  "source": "C:\\Users\\masked\\OneDrive\\\ubb38\uc11c\\ChatGPT\\\uc775\uc2a4\ud2b8\ub799\uc158\\outputs\\change_records\\2026-10-16\\edel-eye-sclera-cleanup\\before_live_snapshot.blend",
   "face_and_lids_untouched": true,
   "animations_added": false
 }

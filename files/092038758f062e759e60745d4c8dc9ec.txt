@@ -4,7 +4,7 @@ PASS physical change serin: 세린 동료 칩 장착 · 현현 완료
 PASS visual identity serin
 PASS live controller bound to committed bag serin
 PASS chip change preserves player state/vitals serin
-NOTE ownership diagnostics C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_serin semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
+NOTE ownership diagnostics C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_serin semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
 PASS presentation conserves items weapon ammo and shots serin shots=0 -> 0
 PASS valid humanoid serin
 PASS bone serin Head
@@ -29,7 +29,7 @@ PASS physical change prototype: 에델 동료 칩 장착 · 현현 완료
 PASS visual identity prototype
 PASS live controller bound to committed bag prototype
 PASS chip change preserves player state/vitals prototype
-NOTE ownership diagnostics C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_prototype semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
+NOTE ownership diagnostics C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_prototype semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
 PASS presentation conserves items weapon ammo and shots prototype shots=0 -> 0
 PASS valid humanoid prototype
 PASS bone prototype Head
@@ -55,7 +55,7 @@ PASS physical change liv: 리브 동료 칩 장착 · 현현 완료
 PASS visual identity liv
 PASS live controller bound to committed bag liv
 PASS chip change preserves player state/vitals liv
-NOTE ownership diagnostics C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_liv semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
+NOTE ownership diagnostics C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-22\four-character-chips-idle\ownership_failure_liv semanticEqual=True rawEqual=False shotsBefore=0 shotsAfter=0
 PASS presentation conserves items weapon ammo and shots liv shots=0 -> 0
 PASS valid humanoid liv
 PASS bone liv Head

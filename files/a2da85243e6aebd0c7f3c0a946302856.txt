@@ -8,9 +8,9 @@ ROOF fixed-camera outside/inside/outside verified=68/68; source roofs remain ina
 LANES doors=204 rooms=20 loot=50 global=2 total=276 W05=W05
 PASS isolated StageScenePreview ready; authored loot50 and B1-B4-only runtime spawn verified
 PASS actual CharacterController enabled, PlayerMotor.SimulationFrozen=false, AI frozen only
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_000_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_000_start.png
 LANE door_in_C01_scanned_Xminus_-1 corners=2 from=(-60.265, 0.960, -69.677) to=(-58.200, 1.080, -69.489)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_000_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_000_finish.png
 PASS door_in_C01_scanned_Xminus_-1 actualSteps=12 end=(-58.671, 1.086, -69.532)
 LANE door_out_C01_scanned_Xminus_-1 corners=2 from=(-58.200, 1.080, -69.489) to=(-60.265, 0.960, -69.677)
 PASS door_out_C01_scanned_Xminus_-1 actualSteps=12 end=(-59.793, 0.957, -69.634)
@@ -58,9 +58,9 @@ LANE door_in_E04_scanned_Zminus_0 corners=2 from=(119.000, 7.015, 43.650) to=(11
 PASS door_in_E04_scanned_Zminus_0 actualSteps=17 end=(119.000, 7.473, 45.917)
 LANE door_out_E04_scanned_Zminus_0 corners=2 from=(119.000, 7.488, 46.350) to=(119.000, 7.015, 43.650)
 PASS door_out_E04_scanned_Zminus_0 actualSteps=17 end=(119.000, 7.131, 44.083)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_024_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_024_start.png
 LANE door_in_E05_metadata_1 corners=2 from=(102.864, 2.940, -5.267) to=(102.474, 3.000, -2.494)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_024_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_024_finish.png
 PASS door_in_E05_metadata_1 actualSteps=18 end=(102.530, 3.012, -2.890)
 LANE door_out_E05_metadata_1 corners=2 from=(102.474, 3.000, -2.494) to=(102.864, 2.940, -5.267)
 PASS door_out_E05_metadata_1 actualSteps=18 end=(102.808, 2.952, -4.870)
@@ -108,9 +108,9 @@ LANE door_in_E12_metadata_1 corners=2 from=(234.938, 5.011, 120.634) to=(234.742
 PASS door_in_E12_metadata_1 actualSteps=18 end=(234.770, 5.272, 123.028)
 LANE door_out_E12_metadata_1 corners=2 from=(234.742, 5.280, 123.427) to=(234.938, 5.011, 120.634)
 PASS door_out_E12_metadata_1 actualSteps=18 end=(234.910, 5.020, 121.033)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_048_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_048_start.png
 LANE door_in_F01_scanned_Xminus_0 corners=4 from=(137.836, 0.060, -153.144) to=(140.495, 0.120, -152.280)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_048_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_048_finish.png
 PASS door_in_F01_scanned_Xminus_0 actualSteps=18 end=(140.095, 0.134, -152.355)
 LANE door_out_F01_scanned_Xminus_0 corners=4 from=(140.495, 0.120, -152.280) to=(137.836, 0.060, -153.144)
 PASS door_out_F01_scanned_Xminus_0 actualSteps=18 end=(138.215, 0.020, -153.009)
@@ -158,9 +158,9 @@ LANE door_in_N07_metadata_0 corners=2 from=(-68.000, 8.260, 102.400) to=(-68.000
 PASS door_in_N07_metadata_0 actualSteps=18 end=(-68.000, 8.245, 100.000)
 LANE door_out_N07_metadata_0 corners=2 from=(-68.000, 8.280, 99.600) to=(-68.000, 8.260, 102.400)
 PASS door_out_N07_metadata_0 actualSteps=18 end=(-68.000, 8.185, 102.000)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_072_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_072_start.png
 LANE door_in_N07_metadata_1 corners=2 from=(-68.000, 8.220, 89.600) to=(-68.000, 8.280, 92.400)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_072_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_072_finish.png
 PASS door_in_N07_metadata_1 actualSteps=18 end=(-68.000, 8.245, 92.000)
 LANE door_out_N07_metadata_1 corners=2 from=(-68.000, 8.280, 92.400) to=(-68.000, 8.220, 89.600)
 PASS door_out_N07_metadata_1 actualSteps=18 end=(-68.000, 8.185, 90.000)
@@ -208,9 +208,9 @@ LANE door_in_N14_scanned_Xminus_-1 corners=3 from=(59.150, 9.060, 84.250) to=(61
 PASS door_in_N14_scanned_Xminus_-1 actualSteps=17 end=(61.401, 9.080, 84.461)
 LANE door_out_N14_scanned_Xminus_-1 corners=3 from=(61.851, 9.120, 84.480) to=(59.150, 9.060, 84.250)
 PASS door_out_N14_scanned_Xminus_-1 actualSteps=17 end=(59.596, 9.020, 84.313)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_096_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_096_start.png
 LANE door_in_N15_metadata_0 corners=2 from=(-50.916, 8.580, 84.835) to=(-51.257, 8.640, 82.056)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_096_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_096_finish.png
 PASS door_in_N15_metadata_0 actualSteps=18 end=(-51.208, 8.621, 82.453)
 LANE door_out_N15_metadata_0 corners=2 from=(-51.257, 8.640, 82.056) to=(-50.916, 8.580, 84.835)
 PASS door_out_N15_metadata_0 actualSteps=18 end=(-50.965, 8.561, 84.438)
@@ -258,9 +258,9 @@ LANE door_in_S03_metadata_1 corners=2 from=(-143.311, 0.060, -83.311) to=(-142.9
 PASS door_in_S03_metadata_1 actualSteps=18 end=(-142.977, 0.192, -80.935)
 LANE door_out_S03_metadata_1 corners=2 from=(-142.921, 0.180, -80.539) to=(-143.311, 0.060, -83.311)
 PASS door_out_S03_metadata_1 actualSteps=18 end=(-143.255, 0.126, -82.915)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_120_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_120_start.png
 LANE door_in_S04_metadata_0 corners=2 from=(-113.446, 0.060, -72.704) to=(-113.057, 0.120, -75.477)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_120_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_120_finish.png
 PASS door_in_S04_metadata_0 actualSteps=18 end=(-113.113, 0.130, -75.081)
 LANE door_out_S04_metadata_0 corners=2 from=(-113.057, 0.120, -75.477) to=(-113.446, 0.060, -72.704)
 PASS door_out_S04_metadata_0 actualSteps=18 end=(-113.391, 0.052, -73.100)
@@ -308,9 +308,9 @@ LANE door_in_S09_metadata_1 corners=2 from=(-194.453, 0.180, -166.778) to=(-194.
 PASS door_in_S09_metadata_1 actualSteps=18 end=(-194.828, 0.240, -164.408)
 LANE door_out_S09_metadata_1 corners=2 from=(-194.890, 0.240, -164.013) to=(-194.453, 0.180, -166.778)
 PASS door_out_S09_metadata_1 actualSteps=18 end=(-194.515, 0.158, -166.383)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_144_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_144_start.png
 LANE door_in_S10_metadata_0 corners=2 from=(-103.914, 0.217, -151.166) to=(-104.256, 0.258, -153.945)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_144_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_144_finish.png
 PASS door_in_S10_metadata_0 actualSteps=18 end=(-104.207, 0.225, -153.548)
 LANE door_out_S10_metadata_0 corners=2 from=(-104.256, 0.258, -153.945) to=(-103.914, 0.217, -151.166)
 PASS door_out_S10_metadata_0 actualSteps=18 end=(-103.963, 0.155, -151.563)
@@ -358,9 +358,9 @@ LANE door_in_W05_metadata_0 corners=2 from=(-133.573, 1.716, 21.804) to=(-133.23
 PASS door_in_W05_metadata_0 actualSteps=18 end=(-133.281, 1.761, 19.422)
 LANE door_out_W05_metadata_0 corners=2 from=(-133.232, 1.800, 19.025) to=(-133.573, 1.716, 21.804)
 PASS door_out_W05_metadata_0 actualSteps=18 end=(-133.524, 1.665, 21.407)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_168_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_168_start.png
 LANE door_in_W05_scanned_Zplus_-12 corners=2 from=(-142.500, 1.560, 20.657) to=(-142.171, 1.800, 17.977)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_168_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_168_finish.png
 PASS door_in_W05_scanned_Zplus_-12 actualSteps=17 end=(-142.224, 1.761, 18.407)
 LANE door_out_W05_scanned_Zplus_-12 corners=2 from=(-142.171, 1.800, 17.977) to=(-142.500, 1.560, 20.657)
 PASS door_out_W05_scanned_Zplus_-12 actualSteps=17 end=(-142.447, 1.573, 20.227)
@@ -408,9 +408,9 @@ LANE door_in_Y01_metadata_1 corners=2 from=(-28.512, 0.090, -119.304) to=(-28.17
 PASS door_in_Y01_metadata_1 actualSteps=18 end=(-28.219, 0.127, -116.922)
 LANE door_out_Y01_metadata_1 corners=2 from=(-28.171, 0.120, -116.525) to=(-28.512, 0.090, -119.304)
 PASS door_out_Y01_metadata_1 actualSteps=18 end=(-28.463, 0.044, -118.907)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_192_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_192_start.png
 LANE door_in_Y02_metadata_1 corners=2 from=(21.473, -0.060, -126.282) to=(21.034, 0.075, -123.517)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_192_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_192_finish.png
 PASS door_in_Y02_metadata_1 actualSteps=18 end=(21.097, 0.025, -123.912)
 LANE door_out_Y02_metadata_1 corners=2 from=(21.034, 0.075, -123.517) to=(21.473, -0.060, -126.282)
 PASS door_out_Y02_metadata_1 actualSteps=18 end=(21.410, -0.080, -125.887)
@@ -458,9 +458,9 @@ LANE room_in_HALL_HALL_service_rack_proposal_r01 corners=2 from=(-2.150, 2.040, 
 PASS room_in_HALL_HALL_service_rack_proposal_r01 actualSteps=8 end=(-1.088, 2.020, 20.400)
 LANE room_out_HALL_HALL_service_rack_proposal_r01 corners=2 from=(-0.650, 2.040, 20.400) to=(-2.150, 2.040, 20.400)
 PASS room_out_HALL_HALL_service_rack_proposal_r01 actualSteps=8 end=(-1.712, 2.020, 20.400)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_216_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_216_start.png
 LANE room_in_N02_N02_night_desk_proposal_r01 corners=2 from=(-221.574, 2.460, 101.369) to=(-223.063, 2.460, 101.552)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_216_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_216_finish.png
 PASS room_in_N02_N02_night_desk_proposal_r01 actualSteps=8 end=(-222.629, 2.478, 101.499)
 LANE room_out_N02_N02_night_desk_proposal_r01 corners=2 from=(-223.063, 2.460, 101.552) to=(-221.574, 2.460, 101.369)
 PASS room_out_N02_N02_night_desk_proposal_r01 actualSteps=8 end=(-222.009, 2.478, 101.422)
@@ -524,10 +524,10 @@ PASS loot_loot_n01_food actualSteps=60 end=(-221.349, 3.694, 166.089)
 LANE loot_loot_n03_records corners=4 from=(-115.620, 6.660, 138.925) to=(-117.148, 6.660, 147.345)
 PASS LOOT_INTERACT loot_n03_records inRange=True canOpen=True opened=True prompt=True
 PASS loot_loot_n03_records actualSteps=62 end=(-116.934, 6.666, 146.907)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_240_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_240_start.png
 LANE loot_loot_n05_medicine corners=3 from=(-157.000, 3.780, 67.350) to=(-158.450, 3.780, 73.000)
 PASS LOOT_INTERACT loot_n05_medicine inRange=True canOpen=True opened=True prompt=True
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_240_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_240_finish.png
 PASS loot_loot_n05_medicine actualSteps=41 end=(-158.351, 3.774, 72.646)
 LANE loot_loot_n08_transformer corners=3 from=(-74.000, 8.220, 138.400) to=(-76.250, 8.220, 146.000)
 PASS LOOT_INTERACT loot_n08_transformer inRange=True canOpen=True opened=True prompt=True
@@ -598,10 +598,10 @@ PASS loot_loot_tools_parts actualSteps=87 end=(-169.421, 1.020, 1.743)
 LANE loot_loot_w01_timber corners=4 from=(-213.582, 2.471, 43.320) to=(-216.363, 2.460, 50.289)
 PASS LOOT_INTERACT loot_w01_timber inRange=True canOpen=True opened=True prompt=True
 PASS loot_loot_w01_timber actualSteps=56 end=(-216.036, 2.423, 49.992)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_264_start.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_264_start.png
 LANE loot_loot_w02_machine corners=3 from=(-181.866, 1.920, 31.955) to=(-183.098, 1.920, 40.481)
 PASS LOOT_INTERACT loot_w02_machine inRange=True canOpen=True opened=True prompt=True
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_264_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_264_finish.png
 PASS loot_loot_w02_machine actualSteps=62 end=(-182.925, 1.903, 40.033)
 LANE loot_loot_w03_tools corners=3 from=(-135.338, 2.940, 34.430) to=(-138.322, 2.940, 42.648)
 PASS LOOT_INTERACT loot_w03_tools inRange=True canOpen=True opened=True prompt=True
@@ -631,10 +631,10 @@ LANE loot_loot_y02_weapons corners=8 from=(21.034, 0.075, -123.517) to=(25.538, 
 PASS LOOT_INTERACT loot_y02_weapons inRange=True canOpen=True opened=True prompt=True
 PASS loot_loot_y02_weapons actualSteps=73 end=(25.069, 0.025, -117.102)
 LANE B4_to_W05 corners=13 from=(-119.000, 0.076, -129.000) to=(-142.500, 1.560, 20.657)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_274_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_274_finish.png
 PASS B4_to_W05 actualSteps=1323 end=(-142.036, 1.524, 20.698)
 LANE B4_to_nearest_exit corners=3 from=(-119.000, 0.076, -129.000) to=(-169.000, 0.085, -143.000)
-CAPTURE C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_275_finish.png
+CAPTURE C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation\play_attempt_02\after_play_lane_275_finish.png
 PASS B4_to_nearest_exit actualSteps=389 end=(-168.597, 0.020, -142.796)
 passed=276 failed=0 lanes=276 lootOpened=50
 RESULT PASS

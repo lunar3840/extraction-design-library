@@ -1,4 +1,4 @@
-C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\work\weapon-ammo-tests\WeaponAmmoTests.cs(15,30): warning CS0649: 'WeaponAmmoTests.Data<T>.entries' 필드에는 할당되지 않으므로 항상 null 기본값을 사용합니다. [C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\work\weapon-ammo-tests\WeaponAmmoTests.csproj]
+C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\work\weapon-ammo-tests\WeaponAmmoTests.cs(15,30): warning CS0649: 'WeaponAmmoTests.Data<T>.entries' 필드에는 할당되지 않으므로 항상 null 기본값을 사용합니다. [C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\work\weapon-ammo-tests\WeaponAmmoTests.csproj]
 PASS 24 unique ammunition entries
 PASS pistol T1-T6 increase penetration without flesh damage inflation
 PASS rifle T1-T6 increase penetration without flesh damage inflation

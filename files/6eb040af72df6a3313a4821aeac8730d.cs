@@ -26,7 +26,7 @@ namespace Escape.EditorTools
     {
         public const string RootName = "__A34_ClinicMoodTrial";
         public const string AssetRoot = "Assets/Escape/Art/ClinicMoodTrial20261030";
-        const string Record = @"C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-30\a-map-clinic-reclaimed-mood-trial";
+        const string Record = @"C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-30\a-map-clinic-reclaimed-mood-trial";
         const string FacadePath = "02_Visual_Replaceable/CLINIC__Visual/BlenderExpansion_CLINIC_Shell/CLINIC_Shell/CLINIC_Shell_renderOpaque";
         const string ExistingLeaf = "Assets/Escape/Art/SurfaceRuin/StageALargeIvy20261030/Materials/IvyLeaf.mat";
         const string ExistingStem = "Assets/Escape/Art/SurfaceRuin/StageALargeIvy20261030/Materials/IvyStem.mat";
@@ -35,7 +35,7 @@ namespace Escape.EditorTools
         const string ExistingStone = "Assets/Escape/Art/BuildingD09/Materials/D09_StoneBase.mat";
         const string ExistingPuddle = "Assets/Escape/Art/WeatherV38/Puddles/V38_Puddles.mat";
         const string VersionMarker = "A34 candidate02 authored cluster";
-        const string LargeIvyPolicy = @"C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-30\a-map-large-building-ivy\staging\profiles\ACTUAL_RENDERER_POLICY_LARGE_IVY.json";
+        const string LargeIvyPolicy = @"C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-30\a-map-large-building-ivy\staging\profiles\ACTUAL_RENDERER_POLICY_LARGE_IVY.json";
 
         static readonly string[] MaterialNames = { "A34_Soil", "A34_Paving", "A34_DryLeaf", "A34_Wet", "A34_PlasterChip", "A34_Root", "A34_IvyLeaf", "A34_Substrate" };
         static readonly string[] MeshNames = { "A34_Ground", "A34_Debris", "A34_Roots", "A34_GrowthStem", "A34_GrowthLeaf", "A34_PlasterLoss" };

@@ -29,8 +29,8 @@
       "title": "기존 B4_to_W05 실제이동은 original W5 공용 길목 검사가 아니다",
       "status": "confirmed_evidence_scope_gap_not_a_movement_bug",
       "source": [
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/StageABlenderExpansionPlayValidation.cs:246",
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:633",
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/StageABlenderExpansionPlayValidation.cs:246",
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:633",
         "C:/UnityProject/escape/Assets/Escape/Runtime/Stage/Blockout/StageABlockoutStructureV08.cs:106"
       ],
       "reproduction": "과거 PlayValidation.BuildLanes는 buildingId=W05의 doorWitness를 고르고 끝점(-142.5,약1.56,20.657)으로 이동한다. original semantic W5는 지도(168,293),Unity XZ(-92,-93)이다. 두 목표는 수평 약124.37m 떨어진다.",
@@ -48,7 +48,7 @@
       "source": [
         "C:/UnityProject/escape/Assets/Escape/Runtime/Enemy/EnemyController.cs:218",
         "C:/UnityProject/escape/Assets/Escape/Runtime/Enemy/EnemyController.cs:539",
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:4"
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:4"
       ],
       "reproduction": "각 B 초입과 두 교량을 고정경로로 통과하며 AI frozen 지형검사와 AI unfrozen 노출검사를 나눠 수행한다. leash는 이동만 제한하고 사선 내 return fire는 제한하지 않는다.",
       "impact": "현재 정적 배치상 고난도 home/leash가 B시작점에 겹치지는 않지만, 시야·연쇄조우·출구문턱 사격 또는 교량 실제이동 정체를 이 근거로 배제할 수 없다.",
@@ -64,7 +64,7 @@
       "source": [
         "C:/UnityProject/escape/Assets/Escape/Runtime/Stage/SessionTestWorld.cs:301",
         "C:/UnityProject/escape/Assets/Escape/Runtime/Stage/Blockout/StageAEncounterSpawner.cs:255",
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:4"
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-28/a-map-blender-environment-expansion/validation/play_attempt_02/EXPANSION_PLAY_VALIDATION.txt:4"
       ],
       "reproduction": "각B에서 가까운 실제 loot 하나를 열고 가까운 출구에서 정상4초 탈출한다. 다음에 TOOLS/POWER/PARTS/HALL의 실제 플레이어 시점에서 문/엄폐/실내기계 전투·루프를 관찰한다.",
       "impact": "한 판에 전맵을 탐험해야 한다는 강제코드는 없으나 전체걷기 연결성이나 frozen AI 파밍 통과만으로 일부구역만 플레이하는 출격의 난도/보상/가독성이 좋다고 결론 낼 수 없다.",

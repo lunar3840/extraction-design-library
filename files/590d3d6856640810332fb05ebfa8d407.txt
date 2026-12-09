@@ -22,5 +22,5 @@ PASS aimed FireDirection produces a real shot and consumes ammunition; firing po
 PASS reload: public Reload starts, rejects shots while busy, completes and transfers existing reserve without changing total rounds
 PASS combat QA complete: locomotion, aim, fire and reload use public APIs; ammunition is conserved and shoulders stay below the head
 PASS All implemented runtime checks passed. Armor fit and visual quality still require review of actual captured images.
-isolatedSaveDirectory=C:\Users\ehoji\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-21\edel-chip-transformation\isolated_profiles\20261021T033030_07e11f86a5694ebc9e92f8ecd9998ad0
+isolatedSaveDirectory=C:\Users\masked\OneDrive\문서\ChatGPT\익스트랙션\outputs\change_records\2026-10-21\edel-chip-transformation\isolated_profiles\20261021T033030_07e11f86a5694ebc9e92f8ecd9998ad0
 completedUtc=2026-10-21T03:31:36.0098955Z

@@ -5,7 +5,7 @@
     "completedUtc": "2026-10-29T22:49:20.9242202Z",
     "status": "complete",
     "error": "",
-    "sourcePoseFile": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\matched_poses.json",
+    "sourcePoseFile": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\matched_poses.json",
     "expectedShots": 18,
     "completedShots": 18,
     "screenWidth": 1920,
@@ -22,7 +22,7 @@
     "shots": [
         {
             "id": "W03_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W03_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W03_outside.png",
             "blocker": "W03_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:48:19.7944214Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -67,7 +67,7 @@
         },
         {
             "id": "POWER_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_POWER_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_POWER_outside.png",
             "blocker": "POWER_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:48:23.4757512Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -112,7 +112,7 @@
         },
         {
             "id": "semantic_W5_S11",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_semantic_W5_S11.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_semantic_W5_S11.png",
             "blocker": "S11_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:48:26.9651395Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -157,7 +157,7 @@
         },
         {
             "id": "HALL_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_outside.png",
             "blocker": "FactoryPBR_Factory2Roof01",
             "captureUtc": "2026-10-29T22:48:42.2015283Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -202,7 +202,7 @@
         },
         {
             "id": "HALL_2F",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_2F.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_2F.png",
             "blocker": "Factory2Wall04",
             "captureUtc": "2026-10-29T22:48:50.9852977Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -247,7 +247,7 @@
         },
         {
             "id": "W03_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W03_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W03_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:48:52.9953056Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -292,7 +292,7 @@
         },
         {
             "id": "W04_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W04_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W04_outside.png",
             "blocker": "W04_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:48:55.7927121Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -337,7 +337,7 @@
         },
         {
             "id": "W04_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W04_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_W04_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:48:57.8068708Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -382,7 +382,7 @@
         },
         {
             "id": "E08_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_E08_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_E08_outside.png",
             "blocker": "E08_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:49:00.0739834Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -427,7 +427,7 @@
         },
         {
             "id": "E08_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_E08_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_E08_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:49:02.0894536Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -472,7 +472,7 @@
         },
         {
             "id": "POWER_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_POWER_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_POWER_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:49:04.0763887Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -517,7 +517,7 @@
         },
         {
             "id": "PARTS_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_PARTS_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_PARTS_outside.png",
             "blocker": "PARTS_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:49:08.3238970Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -562,7 +562,7 @@
         },
         {
             "id": "PARTS_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_PARTS_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_PARTS_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:49:10.3250975Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -607,7 +607,7 @@
         },
         {
             "id": "TOOLS_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_TOOLS_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_TOOLS_outside.png",
             "blocker": "TOOLS_Shell_renderOpaque",
             "captureUtc": "2026-10-29T22:49:12.5021707Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -652,7 +652,7 @@
         },
         {
             "id": "TOOLS_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_TOOLS_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_TOOLS_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:49:14.6774320Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -697,7 +697,7 @@
         },
         {
             "id": "HALL_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_inside.png",
             "blocker": "SouthLobbyRoof__Collision",
             "captureUtc": "2026-10-29T22:49:16.8441287Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",
@@ -742,7 +742,7 @@
         },
         {
             "id": "HALL_G12_B",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_G12_B.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_HALL_G12_B.png",
             "blocker": "1F_NorthFacade_-40.0_Panel_3",
             "captureUtc": "2026-10-29T22:49:18.8858882Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=1 depthTexture=Stage A nearest selected building depth (runtime) depthSize=1920x1080",
@@ -787,7 +787,7 @@
         },
         {
             "id": "curb_blocked",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_curb_blocked.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\after07\\after_curb_blocked.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:49:20.8866485Z",
             "outlineGuard": "last-rendered-state (not UV proof) cameraState=yes material=Hidden/Escape/ToonOutline maskValid=0 depthTexture=UnityBlack depthSize=4x4",

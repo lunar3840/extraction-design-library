@@ -2,7 +2,7 @@
   "status": "PASS_ARCHIVED_WITHOUT_DELETE",
   "utc": "2026-10-30T05:25:45.3270354Z",
   "source": "C:\\UnityProject\\escape\\Assets\\Escape\\Editor\\ClinicMoodStrengthening20261030",
-  "archive": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\a-map-clinic-reclaimed-mood-strengthening\\execution_tools\\final",
+  "archive": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\a-map-clinic-reclaimed-mood-strengthening\\execution_tools\\final",
   "files": [
     {
       "name": "ClinicMoodStrengtheningBridge.cs",

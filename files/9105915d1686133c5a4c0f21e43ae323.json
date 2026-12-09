@@ -10,7 +10,7 @@
     "base_reload_seconds": 3.0,
     "formula_source": "RifleState.cs:139-140",
     "attachment_source": "WeaponAttachments.cs default reloadTime1, Combine multiplication and9 actual fitted catalog definitions",
-    "fit_manifest": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-19\\pc-weapons-originals\\SOURCE_FILES\\main\\outputs\\Weapon_ModFit\\AR_013_A\\fit_manifest.json",
+    "fit_manifest": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-19\\pc-weapons-originals\\SOURCE_FILES\\main\\outputs\\Weapon_ModFit\\AR_013_A\\fit_manifest.json",
     "part_reload_time_multipliers": {
       "att_handguard_stable": 1.0,
       "att_barrel_long": 1.0,
@@ -56,17 +56,17 @@
       "matches_plan": true
     },
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-19\\pc-weapons-originals\\SOURCE_FILES\\main\\outputs\\Weapon_ModFit\\AR_013_A\\fit_manifest.json",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-19\\pc-weapons-originals\\SOURCE_FILES\\main\\outputs\\Weapon_ModFit\\AR_013_A\\fit_manifest.json",
       "sha256": "050b48a2805203c6933f2c35f0da5b78fb772d619f0b27389220fe0c4efed06d",
       "matches_plan": true
     },
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\weapon-grip-reload-20261119\\qa_inputs\\AR_013_A_pass_20.blend",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\weapon-grip-reload-20261119\\qa_inputs\\AR_013_A_pass_20.blend",
       "sha256": "253e45d8e0782197685f090625b02c5f7184477b4496848b6d24f2613aa121cc",
       "matches_plan": true
     },
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-11-20\\weapon-left-hand-orientation\\review_media\\pass_20_v2\\Edel_SCAR_Corrected_Reload_20261120.mp4",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-11-20\\weapon-left-hand-orientation\\review_media\\pass_20_v2\\Edel_SCAR_Corrected_Reload_20261120.mp4",
       "sha256": "1ce5f485aa822292e5f80362495e1e6cf14bee5d89e5a89eaf7926fe34d3f4cc",
       "matches_plan": true
     }

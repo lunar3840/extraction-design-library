@@ -4,7 +4,7 @@
 -nowarn:0436
 -target:exe
 -main:RegressionMain
--out:"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/post_apply_01/RegressionMain.dll"
+-out:"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/post_apply_01/RegressionMain.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/6000.1.0f1/Editor/Data/NetCoreRuntime/shared/Microsoft.NETCore.App/6.0.21/Microsoft.CSharp.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/6000.1.0f1/Editor/Data/NetCoreRuntime/shared/Microsoft.NETCore.App/6.0.21/Microsoft.VisualBasic.Core.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/6000.1.0f1/Editor/Data/NetCoreRuntime/shared/Microsoft.NETCore.App/6.0.21/Microsoft.VisualBasic.dll"
@@ -168,10 +168,10 @@
 -r:"C:/Program Files/Unity/Hub/Editor/6000.1.0f1/Editor/Data/NetCoreRuntime/shared/Microsoft.NETCore.App/6.0.21/System.Xml.XPath.XDocument.dll"
 -r:"C:/UnityProject/escape/Library/ScriptAssemblies/Assembly-CSharp.dll"
 -r:"C:/Program Files/Unity/Hub/Editor/6000.1.0f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll"
-"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/RegressionMain.cs"
-"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/SequenceProgram.cs"
-"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/PureGridProbe.cs"
-"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/PureTransferProbe.cs"
-"C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/AutoReloadChecks.cs"
+"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/RegressionMain.cs"
+"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/SequenceProgram.cs"
+"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/PureGridProbe.cs"
+"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/PureTransferProbe.cs"
+"C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-23/unified-figma-ui/staging/common/offline/AutoReloadChecks.cs"
 "C:/UnityProject/escape/Assets/Escape/Runtime/Inventory/InventoryDoubleClickSequence.cs"
 "C:/UnityProject/escape/Assets/Escape/Runtime/Weapon/Core/AutomaticReloadRules.cs"

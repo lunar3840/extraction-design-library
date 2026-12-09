@@ -156,7 +156,7 @@
       "note": "Full basic armor\u002BAR001\u002B60T1\u002Binjector\u002Bwater; exact funding is an explicit fixture, not normal gameplay income"
     }
   ],
-  "disk_path": "C:\\Users\\ehoji\\OneDrive\\\uBB38\uC11C\\ChatGPT\\\uC775\uC2A4\uD2B8\uB799\uC158\\outputs\\change_records\\2026-10-29\\a-map-intent-audit\\loot\\session_probe\\isolated_disk\\be2fa0bca2e14b85a07e34b447902154\\slot-1.json",
+  "disk_path": "C:\\Users\\masked\\OneDrive\\\uBB38\uC11C\\ChatGPT\\\uC775\uC2A4\uD2B8\uB799\uC158\\outputs\\change_records\\2026-10-29\\a-map-intent-audit\\loot\\session_probe\\isolated_disk\\be2fa0bca2e14b85a07e34b447902154\\slot-1.json",
   "boundaries": "Actual gameplay code directly compiled; Unity JsonUtility emulated with System.Text.Json field-only adapter, Resources text JSON files read directly, no authored ScriptableObject quests loaded, no Unity process or personal save access",
   "scope": "Controlled memory/disk transaction proof, not player behavior or successful economy recovery"
 }

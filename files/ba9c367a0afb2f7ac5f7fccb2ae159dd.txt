@@ -1,7 +1,7 @@
 PASS actual-A-map-controller-and-components
 PASS single-local-controller
 PASS 36-preloaded-clips-18-bounded-voices
-save=C:/Users/ehoji/AppData/Local/Temp/DefaultCompany/escape\StageMapPreview\125c905b6a0549059516899f1ab696a9 weapon=AR_001 magazine=0 reserve=100 frozen=False
+save=C:/Users/masked/AppData/Local/Temp/DefaultCompany/escape\StageMapPreview\125c905b6a0549059516899f1ab696a9 weapon=AR_001 magazine=0 reserve=100 frozen=False
 PASS isolated-preview-save
 PASS actual-reload-request
 PASS actual-A-map-body-fire

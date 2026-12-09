@@ -48,19 +48,19 @@
   "rightCameraQualification": "Near-matched original closeup camera, not bit-identical; original values retained. No claim of exact pixel-alignment.",
   "snapshotSources": [
     {
-      "file": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_right5_edel_off_skin.json",
+      "file": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_right5_edel_off_skin.json",
       "sha256": "3ec2d55bd35cb799ff6a343e0c16481929d4328183ee731b9c255ef2bcc35120"
     },
     {
-      "file": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_grasp7a_edel_off_skin.json",
+      "file": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_grasp7a_edel_off_skin.json",
       "sha256": "964b57fc20c344edf1a001bb44dc9599e0fac960e5b4c26fb407cbb977dcbee1"
     },
     {
-      "file": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_index12_edel_off_skin.json",
+      "file": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_index12_edel_off_skin.json",
       "sha256": "bc01e82a1eefdbcd9ceabb85a4c7964eadd671fc5b4fab9de35da2b10ce31ecc"
     },
     {
-      "file": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_index12_rebind_skin.json",
+      "file": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\edel-natural-arm-pose\\r25_index12_rebind_skin.json",
       "sha256": "a53918c09a9b2394acdce48ace692bf9b81b441462287aa61d2349dfc75327c1"
     }
   ],

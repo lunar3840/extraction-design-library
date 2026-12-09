@@ -5,7 +5,7 @@
     "completedUtc": "2026-10-29T22:01:48.2198058Z",
     "status": "complete",
     "error": "",
-    "sourcePoseFile": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-29/a-map-behavior-visibility-fixes/main/FIXED_CURRENT_POSES.json",
+    "sourcePoseFile": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-29/a-map-behavior-visibility-fixes/main/FIXED_CURRENT_POSES.json",
     "expectedShots": 18,
     "completedShots": 18,
     "screenWidth": 1920,
@@ -19,7 +19,7 @@
     "shots": [
         {
             "id": "W03_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W03_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W03_outside.png",
             "blocker": "Leaves",
             "captureUtc": "2026-10-29T22:01:04.7023105Z",
             "feet": {
@@ -63,7 +63,7 @@
         },
         {
             "id": "POWER_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_POWER_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_POWER_outside.png",
             "blocker": "POWER_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:01:08.3800479Z",
             "feet": {
@@ -107,7 +107,7 @@
         },
         {
             "id": "semantic_W5_S11",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_semantic_W5_S11.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_semantic_W5_S11.png",
             "blocker": "S11_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:01:11.6603697Z",
             "feet": {
@@ -151,7 +151,7 @@
         },
         {
             "id": "HALL_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_outside.png",
             "blocker": "FactoryPBR_Factory2Roof01",
             "captureUtc": "2026-10-29T22:01:15.5060995Z",
             "feet": {
@@ -195,7 +195,7 @@
         },
         {
             "id": "HALL_2F",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_2F.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_2F.png",
             "blocker": "Factory2Wall04",
             "captureUtc": "2026-10-29T22:01:17.7060225Z",
             "feet": {
@@ -239,7 +239,7 @@
         },
         {
             "id": "W03_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W03_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W03_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:19.8892474Z",
             "feet": {
@@ -283,7 +283,7 @@
         },
         {
             "id": "W04_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W04_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W04_outside.png",
             "blocker": "W04_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:01:22.6630792Z",
             "feet": {
@@ -327,7 +327,7 @@
         },
         {
             "id": "W04_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W04_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_W04_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:24.6742704Z",
             "feet": {
@@ -371,7 +371,7 @@
         },
         {
             "id": "E08_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_E08_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_E08_outside.png",
             "blocker": "E08_Roof_renderOpaque",
             "captureUtc": "2026-10-29T22:01:26.9762282Z",
             "feet": {
@@ -415,7 +415,7 @@
         },
         {
             "id": "E08_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_E08_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_E08_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:28.9543683Z",
             "feet": {
@@ -459,7 +459,7 @@
         },
         {
             "id": "POWER_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_POWER_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_POWER_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:30.8497260Z",
             "feet": {
@@ -503,7 +503,7 @@
         },
         {
             "id": "PARTS_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_PARTS_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_PARTS_outside.png",
             "blocker": "Leaves",
             "captureUtc": "2026-10-29T22:01:35.4519032Z",
             "feet": {
@@ -547,7 +547,7 @@
         },
         {
             "id": "PARTS_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_PARTS_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_PARTS_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:37.4592801Z",
             "feet": {
@@ -591,7 +591,7 @@
         },
         {
             "id": "TOOLS_outside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_TOOLS_outside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_TOOLS_outside.png",
             "blocker": "TOOLS_Shell_renderOpaque",
             "captureUtc": "2026-10-29T22:01:39.6287523Z",
             "feet": {
@@ -635,7 +635,7 @@
         },
         {
             "id": "TOOLS_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_TOOLS_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_TOOLS_inside.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:42.0105476Z",
             "feet": {
@@ -679,7 +679,7 @@
         },
         {
             "id": "HALL_inside",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_inside.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_inside.png",
             "blocker": "SouthLobbyRoof__Collision",
             "captureUtc": "2026-10-29T22:01:44.1071167Z",
             "feet": {
@@ -723,7 +723,7 @@
         },
         {
             "id": "HALL_G12_B",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_G12_B.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_HALL_G12_B.png",
             "blocker": "1F_NorthFacade_-40.0_Panel_3",
             "captureUtc": "2026-10-29T22:01:46.1461143Z",
             "feet": {
@@ -767,7 +767,7 @@
         },
         {
             "id": "curb_blocked",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_curb_blocked.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures\\before04\\before_curb_blocked.png",
             "blocker": "",
             "captureUtc": "2026-10-29T22:01:48.1854699Z",
             "feet": {

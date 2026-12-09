@@ -1,6 +1,6 @@
 {
   "schema": "A_MAP_UNITY_STAIN_UV_COMPARISON_1",
-  "actualFile": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-28\\a-map-blender-environment-expansion\\main\\ACTUAL_STAIN_UV_639287289736825840.json",
+  "actualFile": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-28\\a-map-blender-environment-expansion\\main\\ACTUAL_STAIN_UV_639287289736825840.json",
   "expectedFile": "EXPECTED_STAIN_UV_CORNERS_ALL.json",
   "positionToleranceMetres": 0.0002,
   "uvTolerance": 0.0002,

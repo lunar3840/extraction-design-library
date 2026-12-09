@@ -1,7 +1,7 @@
 {
     "context": "Current portrait rig, independent closeup camera",
     "model": "Player_Edel",
-    "fixedCameraReference": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r25_grasp9_edel_detail_right.json",
+    "fixedCameraReference": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r25_grasp9_edel_detail_right.json",
     "modelPosition": {
         "x": -0.02401171810925007,
         "y": -100.00201416015625,
@@ -20,8 +20,8 @@
         "z": -0.1455000936985016
     },
     "files": [
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_0.png",
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_90.png",
-        "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_270.png"
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_0.png",
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_90.png",
+        "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-24/edel-natural-arm-pose/r26_finalgrip_edel_detail_right_270.png"
     ]
 }

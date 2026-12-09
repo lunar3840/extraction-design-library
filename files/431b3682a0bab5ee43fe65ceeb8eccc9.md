@@ -9,7 +9,7 @@ library_round_summary: 여러 정적 환경 에셋을 개별·일괄 처리하�
 library_ready: true
 library_publish_status: published
 library_publish_reason: 기존D09 당일05회차로 허용29문서·22이미지·7명시쌍 공개 게시 및 익명해시·실제화면 열람 확인
-library_published_url: https://extraction-design-library-ehoji.ehojin0415.chatgpt.site/#outputs%2Fchange_records%2F2026-10-29%2Fa-map-structural-ruin-studies%2FCHANGE_RECORD.md
+library_published_url: https://extraction-design-library-masked.masked-id.chatgpt.site/#outputs%2Fchange_records%2F2026-10-29%2Fa-map-structural-ruin-studies%2FCHANGE_RECORD.md
 library_verified_at: 2026-10-29T13:08:20.190Z
 library_publication_receipt: outputs/change_records/2026-10-29/a-map-structural-ruin-studies/PUBLICATION_VERIFICATION.json
 ---
@@ -91,4 +91,4 @@ library_publication_receipt: outputs/change_records/2026-10-29/a-map-structural-
 - 범용정적환경도구의기능검증과최종후보04의두격리시안아트PASS를구별했다. 선택부모변환오차0/S06충돌26은그검사범위로만유지하며van/Y05/상자3종은덩굴API검사다. 시안의기존실내카운터2개제외를범용자동판자정리기능으로과장하지않았다. 초기흰proxy/잔해부유오인/이전Prop7→S06오인정정·중간실패를보존했다.
 - 전체A맵적용/Play/FPS/NavMesh/교전/플레이가림·그림자/게임중동적붕괴는검증하지않았다. 정적MeshFilter대상·특수shader/합쳐진재질자동판별한계와수동보호영역·실제게임검증필요를유지했다. 판매자모델/텍스처·코드·DLL·백업바이너리는올리지않았다.
 - 게시담당은Unity/Assets/Figma/Blender/원본게임데이터/편집기/인증을실행·변경하지않았다. 사이트UIv18/환경revision9그대로자료만갱신했다.
-- 공개주소: https://extraction-design-library-ehoji.ehojin0415.chatgpt.site/#outputs%2Fchange_records%2F2026-10-29%2Fa-map-structural-ruin-studies%2FCHANGE_RECORD.md
+- 공개주소: https://extraction-design-library-masked.masked-id.chatgpt.site/#outputs%2Fchange_records%2F2026-10-29%2Fa-map-structural-ruin-studies%2FCHANGE_RECORD.md

@@ -2,7 +2,7 @@
   "instruction_date_kst": "2026-11-20",
   "scope": "currently implemented playable-character animation paths; new weapon candidate remains outside Unity",
   "source": {
-    "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\character-sync-20261102\\EDEL_ShoulderConnection_r18.blend",
+    "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\character-sync-20261102\\EDEL_ShoulderConnection_r18.blend",
     "sha256": "73fa5c397c9004cb788717df6cac7caf3bd58f105780b63fa3bdf85ac8a49908",
     "matches_production_manifest": true
   },

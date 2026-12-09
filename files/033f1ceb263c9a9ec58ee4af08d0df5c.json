@@ -1,6 +1,6 @@
 [
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Edel\\Edel_ImportReady.blend",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Edel\\Edel_ImportReady.blend",
     "package_path": "01_MODELS/Edel/AUTHORING/Edel_ImportReady.blend",
     "role": "editable source; runtime corrections not baked",
     "bytes": 47471946,
@@ -8,7 +8,7 @@
     "source_mtime_ns": 1792665868325745400
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Edel\\manifest.json",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Edel\\manifest.json",
     "package_path": "01_MODELS/Edel/AUTHORING/source_inventory.json",
     "role": "historical source inventory",
     "bytes": 8007,
@@ -512,7 +512,7 @@
     "source_mtime_ns": 1792549898183891000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Serin\\Serin_ImportReady.blend",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Serin\\Serin_ImportReady.blend",
     "package_path": "01_MODELS/Serin/AUTHORING/Serin_ImportReady.blend",
     "role": "editable source; runtime corrections not baked",
     "bytes": 184594961,
@@ -520,7 +520,7 @@
     "source_mtime_ns": 1792664269111474600
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Serin\\manifest.json",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\roster-20261022\\models\\unity_ready\\Serin\\manifest.json",
     "package_path": "01_MODELS/Serin/AUTHORING/source_inventory.json",
     "role": "historical source inventory",
     "bytes": 6278,
@@ -896,7 +896,7 @@
     "source_mtime_ns": 1788706091760226000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_front.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_front.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_game_front.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 1995054,
@@ -904,7 +904,7 @@
     "source_mtime_ns": 1793248954797628000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_side.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_side.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_game_side.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 1659779,
@@ -912,7 +912,7 @@
     "source_mtime_ns": 1793248955743923200
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_back.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_game_back.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_game_back.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 1596566,
@@ -920,7 +920,7 @@
     "source_mtime_ns": 1793248956627523300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_inventory_close.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_inventory_close.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_inventory_close.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 385611,
@@ -928,7 +928,7 @@
     "source_mtime_ns": 1793248956890643300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_outdoor_sun.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_outdoor_sun.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_outdoor_sun.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 2927114,
@@ -936,7 +936,7 @@
     "source_mtime_ns": 1793248946180379000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_outdoor_shade.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\edel-shading-first-pass\\after_outdoor_shade.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29/after_outdoor_shade.png",
     "role": "historical actual Unity screenshot; D15 skin-shading pass",
     "bytes": 2743956,
@@ -944,7 +944,7 @@
     "source_mtime_ns": 1793248947080376800
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_45.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_45.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_45.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 966375,
@@ -952,7 +952,7 @@
     "source_mtime_ns": 1792819085499520300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_45_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_45_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_45_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 485412,
@@ -960,7 +960,7 @@
     "source_mtime_ns": 1792819085536039200
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_90.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_90.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_90.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 950190,
@@ -968,7 +968,7 @@
     "source_mtime_ns": 1792819085679428400
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_90_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_90_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_90_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 442527,
@@ -976,7 +976,7 @@
     "source_mtime_ns": 1792819085717170200
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_135.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_135.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_135.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 949611,
@@ -984,7 +984,7 @@
     "source_mtime_ns": 1792819085865606500
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_135_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_135_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_135_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 430530,
@@ -992,7 +992,7 @@
     "source_mtime_ns": 1792819085904380600
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_180.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_180.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_180.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 953142,
@@ -1000,7 +1000,7 @@
     "source_mtime_ns": 1792819086043946300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_180_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_180_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_180_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 457942,
@@ -1008,7 +1008,7 @@
     "source_mtime_ns": 1792819086081122000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_225.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_225.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_225.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 960489,
@@ -1016,7 +1016,7 @@
     "source_mtime_ns": 1792819086220460000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_225_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_225_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_225_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 478221,
@@ -1024,7 +1024,7 @@
     "source_mtime_ns": 1792819086258505000
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_270.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_270.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_270.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 943685,
@@ -1032,7 +1032,7 @@
     "source_mtime_ns": 1792819086402568900
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_270_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_270_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_270_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 430703,
@@ -1040,7 +1040,7 @@
     "source_mtime_ns": 1792819086437496400
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_315.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_315.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_315.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 943256,
@@ -1048,7 +1048,7 @@
     "source_mtime_ns": 1792819086578055200
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_315_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\after_serin_315_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/after_serin_315_portrait.png",
     "role": "actual Unity reference; front was subsequently restored, see separate latest front",
     "bytes": 419695,
@@ -1056,7 +1056,7 @@
     "source_mtime_ns": 1792819086613844600
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\verified-20261024\\candidate_front_serin_0_portrait.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-24\\straight-innerwear-boundary\\verified-20261024\\candidate_front_serin_0_portrait.png",
     "package_path": "02_REFERENCES/Serin/2026-10-24/latest_front_restored.png",
     "role": "latest accepted restored front; original filename in manifest",
     "bytes": 492978,
@@ -1064,7 +1064,7 @@
     "source_mtime_ns": 1792822945629570700
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-10-27\\EDEL_Animation_Handoff\\04_PREVIEWS\\Edel_CurrentLowReady_STATIC_REFERENCE.glb",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-10-27\\EDEL_Animation_Handoff\\04_PREVIEWS\\Edel_CurrentLowReady_STATIC_REFERENCE.glb",
     "package_path": "02_REFERENCES/Edel/2026-10-27/Edel_CurrentLowReady_STATIC_REFERENCE.glb",
     "role": "historical static surface/weapon reference; no rig/animation/physics; not latest D15 shading",
     "bytes": 14041296,
@@ -1072,7 +1072,7 @@
     "source_mtime_ns": 1793092202350331500
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\equipment-art-model-handoff\\CHAT_PRO_HANDOFF_PROMPT.md",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\equipment-art-model-handoff\\CHAT_PRO_HANDOFF_PROMPT.md",
     "package_path": "03_DESIGN/CHAT_PRO_HANDOFF_PROMPT.md",
     "role": "current equipment art/model instruction, all54 candidate items",
     "bytes": 9938,
@@ -1080,7 +1080,7 @@
     "source_mtime_ns": 1793269451049882300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\equipment-art-model-handoff\\COPY_PASTE_PROMPT.md",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\equipment-art-model-handoff\\COPY_PASTE_PROMPT.md",
     "package_path": "03_DESIGN/PREVIOUS_COPY_PASTE_PROMPT.md",
     "role": "previous short prompt; ZIP entry prompt takes precedence for attachment paths",
     "bytes": 2919,
@@ -1176,7 +1176,7 @@
     "source_mtime_ns": 1793248496875041700
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_front.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_front.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_game_front.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 1958302,
@@ -1184,7 +1184,7 @@
     "source_mtime_ns": 1793250737407909300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_side.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_side.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_game_side.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 1615345,
@@ -1192,7 +1192,7 @@
     "source_mtime_ns": 1793250738556391600
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_back.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_game_back.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_game_back.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 1626514,
@@ -1200,7 +1200,7 @@
     "source_mtime_ns": 1793250739373660300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_outdoor_sun.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_outdoor_sun.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_outdoor_sun.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 2724539,
@@ -1208,7 +1208,7 @@
     "source_mtime_ns": 1793250733940814800
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_outdoor_shade.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_outdoor_shade.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_outdoor_shade.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 2549326,
@@ -1216,7 +1216,7 @@
     "source_mtime_ns": 1793250734774314300
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_environment_overview.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\global-outline-cartoon-pass\\after_environment_overview.png",
     "package_path": "02_REFERENCES/Edel/2026-10-29-outline/after_environment_overview.png",
     "role": "latest actual Unity world outline follow-up; priority over prior same-day world screenshot",
     "bytes": 2362088,
@@ -1224,7 +1224,7 @@
     "source_mtime_ns": 1793250740302450800
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\before_edel_authoring.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\before_edel_authoring.png",
     "package_path": "05_VALIDATION/before_edel_authoring.png",
     "role": "source/copy Blender check render, not runtime game validation",
     "bytes": 392826,
@@ -1232,7 +1232,7 @@
     "source_mtime_ns": 1793300648341023900
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\after_edel_authoring.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\after_edel_authoring.png",
     "package_path": "05_VALIDATION/after_edel_authoring.png",
     "role": "source/copy Blender check render, not runtime game validation",
     "bytes": 392858,
@@ -1240,7 +1240,7 @@
     "source_mtime_ns": 1793300652456965200
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\before_serin_authoring.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\before_serin_authoring.png",
     "package_path": "05_VALIDATION/before_serin_authoring.png",
     "role": "source/copy Blender check render, not runtime game validation",
     "bytes": 304548,
@@ -1248,7 +1248,7 @@
     "source_mtime_ns": 1793300654838401100
   },
   {
-    "source": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\after_serin_authoring.png",
+    "source": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-30\\equipment-art-model-package\\after_serin_authoring.png",
     "package_path": "05_VALIDATION/after_serin_authoring.png",
     "role": "source/copy Blender check render, not runtime game validation",
     "bytes": 304589,

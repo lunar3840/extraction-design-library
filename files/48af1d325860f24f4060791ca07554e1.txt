@@ -1,4 +1,4 @@
-PASS save path is isolated StageMapPreview temporary storage: C:\Users\ehoji\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\f76c445fb46a49de9bb8c1cb989e57af\slot-1.json
+PASS save path is isolated StageMapPreview temporary storage: C:\Users\masked\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\f76c445fb46a49de9bb8c1cb989e57af\slot-1.json
 PASS actual first departure created exactly50 authored farming containers
 PASS an actual selected N2/N3/N4 boss exists in this departure
 PASS prefer actual selected N4 to retest original fixture artifact; selected=N4; another selected eligible boss is used only if N4 absent

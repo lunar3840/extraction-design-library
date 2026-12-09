@@ -51,7 +51,7 @@ NOTE BASELINE A03_south complete=True direct=True corners=2 length=28.02 public 
 NOTE BASELINE A01_cross complete=True direct=False corners=8 length=47.71 public PathComplete
 NOTE BASELINE A02_cross complete=True direct=True corners=2 length=22.00 public PathComplete
 NOTE BASELINE A03_cross complete=True direct=True corners=2 length=25.00 public PathComplete
-NOTE V26 before-placement baseline persisted to C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-01/a-map-approach-clusters-v27/V27_PATH_BASELINE.json
+NOTE V26 before-placement baseline persisted to C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-01/a-map-approach-clusters-v27/V27_PATH_BASELINE.json
 NOTE NavMesh plans and clearance checks do not replace physical play traversal.
 passed=7 failed=0
 RESULT PASS

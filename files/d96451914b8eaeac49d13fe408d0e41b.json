@@ -1,7 +1,7 @@
 {
   "schema": "W10_ROUNDTRIP_VALIDATION_1",
   "blenderVersion": "5.2.3 LTS",
-  "manifest": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\EXPORT_MANIFEST.json",
+  "manifest": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\EXPORT_MANIFEST.json",
   "manifestSHA256": "723c89237ab4cfbcebde0054e0dfe33345845892986c6c530e1fe030581e837c",
   "fbxGeometryMirroredXForUnity": true,
   "fbx": [
@@ -6365,235 +6365,235 @@
     "images": [
       {
         "image": "D09_BrickRed_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_BrickRed_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_BrickRed_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_BrickRed_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_ConcreteLight_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_ConcreteLight_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_ConcreteLight_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_ConcreteLight_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_GlassMuted_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_GlassMuted_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_GlassMuted_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_GlassMuted_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_IronDark_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_IronDark_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_IronDark_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_IronDark_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterCream_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterCream_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterCream_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterCream_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterIvory_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterIvory_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterIvory_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterIvory_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterOchre_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterOchre_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_PlasterOchre_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_PlasterOchre_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SheetPatina_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SheetPatina_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SheetPatina_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SheetPatina_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SlateRoof_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SlateRoof_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_SlateRoof_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_SlateRoof_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_StoneBase_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_StoneBase_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_StoneBase_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_StoneBase_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TerracottaRoof_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TerracottaRoof_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TerracottaRoof_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TerracottaRoof_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TileGreen_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TileGreen_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_TileGreen_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_TileGreen_Normal.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_WoodAged_BaseColor.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_BaseColor.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_BaseColor.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_WoodAged_MetalSmooth.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_MetalSmooth.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_MetalSmooth.png",
         "packed": false,
         "exists": true
       },
       {
         "image": "D09_WoodAged_Normal.png",
-        "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_Normal.png",
+        "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-26\\a-map-blender-warehouse-sample\\blender\\export\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\UnityProject\\escape\\Assets\\Escape\\Art\\BuildingD09\\Textures\\D09_WoodAged_Normal.png",
         "packed": false,
         "exists": true
       }

@@ -1,5 +1,5 @@
 ACTUAL_VISIBILITY_RESTORE_RESIZE_PERF
-store=C:\Users\ehoji\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\1a313c529b814bcdbbb88a403b023ebd\slot-1.json
+store=C:\Users\masked\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\1a313c529b814bcdbbb88a403b023ebd\slot-1.json
 METHOD controlled fixedW03; AI frozen; original/mask30rendered warmframes plus6screenshotsettleframes excluded,45sampleframes; RTreadback happens only after timing; editor full-frameCPU and available globalGPU timing are comparative observations, not standalone build benchmarks.
 PASS warm actual actor mask ready
 MASK_BOUNDS main_resolution rt=960x540 bounds=(0.468155, 0.424242, 0.537636, 0.584768) actorRectFraction=0.01115341 coveragePixels=628 directOutside=0 flippedReadbackOutside=0

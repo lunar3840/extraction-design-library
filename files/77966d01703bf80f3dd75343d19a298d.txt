@@ -18,7 +18,7 @@ namespace Escape.EditorTools
     [InitializeOnLoad]
     public static class ThumbnailLightingValidation
     {
-        const string Record="C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-21/thumbnail-lighting-fix";
+        const string Record="C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-21/thumbnail-lighting-fix";
         const string Request="Library/ThumbnailLightingValidation.request";
         const string Key="ThumbnailLightingValidation.";
         static PlayerMotor player;static StageScenePreview preview;static int frames,index,phase;

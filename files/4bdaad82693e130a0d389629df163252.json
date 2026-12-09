@@ -4,7 +4,7 @@
     "startedUtc": "2026-10-29T22:50:47.8248457Z",
     "endedUtc": "2026-10-29T22:50:53.0018106Z",
     "error": "",
-    "sourcePose": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/before04/matched_poses.json",
+    "sourcePose": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/before04/matched_poses.json",
     "method": "Actual GameView, 10 adjacent fully active lateral PlayerMotor.Simulate frames with camera recenter; diagnostic .25-second reveal refresh per frame; Stopwatch elapsed time surrounds only RefreshForDiagnostics with no pass threshold. No fade, entry/exit, or all-angle coverage.",
     "expectedFrames": 10,
     "capturedFrames": 10,
@@ -32,7 +32,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_00.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_00.png",
             "blocker": "Leaves",
             "feet": {
                 "x": -135.23300170898438,
@@ -84,7 +84,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_01.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_01.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -135.37156677246095,
@@ -136,7 +136,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_02.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_02.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -135.5101318359375,
@@ -188,7 +188,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_03.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_03.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -135.64869689941407,
@@ -240,7 +240,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_04.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_04.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -135.78726196289063,
@@ -292,7 +292,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_05.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_05.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -135.9258270263672,
@@ -344,7 +344,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_06.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_06.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -136.06439208984376,
@@ -396,7 +396,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_07.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_07.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -136.20294189453126,
@@ -448,7 +448,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_08.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_08.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -136.3415069580078,
@@ -500,7 +500,7 @@
             "maskDraws": 36,
             "occluderMaskDraws": 15,
             "validOpenings": 3,
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_09.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/captures/motion02\\motion_09.png",
             "blocker": "W03_Roof_renderOpaque",
             "feet": {
                 "x": -136.48007202148438,

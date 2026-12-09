@@ -1,5 +1,5 @@
 ﻿EDITMODE BASE CAMP EXPANSION CHECKS
-Project: C:\Users\ehoji\AppData\Local\Temp\tetris-unity-validation-20261012
+Project: C:\Users\masked\AppData\Local\Temp\tetris-unity-validation-20261012
 Scope: base geometry and actual player collision only; no A-map, profile, housing or NPC runtime.
 PASS actual SmallBaseCampView created
 PASS base root scale remains one

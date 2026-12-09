@@ -274,7 +274,7 @@
     }
   },
   "regional_limit": "G groups and H groups are actor groups, not an approved disjoint spatial region partition. Presence of machine patrols in all G areas and global majority are static facts; per-spatial-region majority requires approved area mapping and cannot be inferred as gameplay PASS from these counts.",
-  "selected_adjacent_route_proposal": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\a-map-behavior-visibility-fixes\\routes\\CURB02_PROPOSAL_639288554291611528.json",
+  "selected_adjacent_route_proposal": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-29\\a-map-behavior-visibility-fixes\\routes\\CURB02_PROPOSAL_639288554291611528.json",
   "changed_prefab_documents": [
     {
       "file_id": "285791522515627408",

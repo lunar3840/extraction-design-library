@@ -14,7 +14,7 @@ namespace Escape.EditorTools
     [InitializeOnLoad]
     public static class StageBrightnessReadOnlySnapshot
     {
-        const string Record = "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-21/brightness-diagnosis/orphan-isolation";
+        const string Record = "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-21/brightness-diagnosis/orphan-isolation";
         static int frames;
         static string cullReport;
         static StageBrightnessReadOnlySnapshot()

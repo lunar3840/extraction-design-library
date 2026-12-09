@@ -66,4 +66,4 @@ Runtime/Weapon/Core/WeaponAffixes.cs: 옵션 추첨 범위.
 Runtime/Equipment/Core/ArmorState.cs: 보호등급 대비 관통/마모 계수.
 
 검증과 전후 증빙
-C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-19/weapon-ammo-tiers/CHANGE_RECORD.md
+C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-19/weapon-ammo-tiers/CHANGE_RECORD.md

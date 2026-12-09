@@ -7,7 +7,7 @@
   "sampled_files": [
     {
       "relative_path": "Resources/ItemCatalog.json",
-      "clone_path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Resources\\ItemCatalog.json",
+      "clone_path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Resources\\ItemCatalog.json",
       "clone_sha256": "F090712BE4403C233E8E69778C21919959894C06A0ED1975B6315B81C77FBF55",
       "production_path": "C:\\UnityProject\\escape\\Assets\\Escape\\Resources\\ItemCatalog.json",
       "production_sha256": "8A9D86424259C014D0C6A77B0D69602383B6FDF000EAC6AC6813EDC42F962984",
@@ -18,7 +18,7 @@
     },
     {
       "relative_path": "Resources/ShopCatalog.json",
-      "clone_path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Resources\\ShopCatalog.json",
+      "clone_path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Resources\\ShopCatalog.json",
       "clone_sha256": "B11CE5F01CFA7C9D3A8DDF7071401951451DA26A3BC2977BA3BD03F2406781BB",
       "production_path": "C:\\UnityProject\\escape\\Assets\\Escape\\Resources\\ShopCatalog.json",
       "production_sha256": "6562D8D442360574777D6D780BC21C50098616B63146A2FFEB309F0E73755584",
@@ -29,7 +29,7 @@
     },
     {
       "relative_path": "Runtime/Loot/LootCatalog.cs",
-      "clone_path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Loot\\LootCatalog.cs",
+      "clone_path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Loot\\LootCatalog.cs",
       "clone_sha256": "6046DE8286DBCC2D609B3D3F4149B6EC26FF997F16DDEB4212DC273F3F91471F",
       "production_path": "C:\\UnityProject\\escape\\Assets\\Escape\\Runtime\\Loot\\LootCatalog.cs",
       "production_sha256": "33B47703DECA9DD01FF1F5E4D275ED09F8A713D1054A09D690257A8EB83889DF",
@@ -40,7 +40,7 @@
     },
     {
       "relative_path": "Runtime/Loot/LootInteractor.cs",
-      "clone_path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Loot\\LootInteractor.cs",
+      "clone_path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Loot\\LootInteractor.cs",
       "clone_sha256": "BEF69F5CBE91CF28ED348D755E4F7D028E27148D93C1E2CFDA322846BF13B0E5",
       "production_path": "C:\\UnityProject\\escape\\Assets\\Escape\\Runtime\\Loot\\LootInteractor.cs",
       "production_sha256": "0A2A268BC45098D87E698B1FC0E1A996E5D9FB7E25B3CCAF32D26FE46CF6D89D",
@@ -51,7 +51,7 @@
     },
     {
       "relative_path": "Runtime/Stage/SessionInventoryPresentation.cs",
-      "clone_path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Stage\\SessionInventoryPresentation.cs",
+      "clone_path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\loot-production-validation\\Assets\\Escape\\Runtime\\Stage\\SessionInventoryPresentation.cs",
       "clone_sha256": "093C72D0A6DD12717942D3EA289B5063D2D95CD65E43ACDC44AF52E2ADE5186B",
       "production_path": "C:\\UnityProject\\escape\\Assets\\Escape\\Runtime\\Stage\\SessionInventoryPresentation.cs",
       "production_sha256": "646C4FB773888F2F9CC1B2845BD50C3BDE622611443569FCE598CEB8B9FD93EB",
@@ -275,14 +275,14 @@
     "kind": "Roslyn compile only, no Unity runtime or editor execution",
     "source_file_count": 172,
     "started_kst": "2026-10-19T15:23:10.3273501+09:00",
-    "artifact": "C:\\Users\\ehoji\\AppData\\Local\\Temp\\escape-loot-after-compile\\LateIntegrationRuntime.dll",
+    "artifact": "C:\\Users\\masked\\AppData\\Local\\Temp\\escape-loot-after-compile\\LateIntegrationRuntime.dll",
     "artifact_bytes": 1037824,
     "artifact_write_kst": "2026-10-19T15:23:19.7624983+09:00",
     "error_count": 0,
     "warning_count": 20,
     "stderr": null,
-    "stdout_file": "C:\\Users\\ehoji\\AppData\\Local\\Temp\\escape-loot-after-compile\\compile-late-runtime.txt",
-    "response_file": "C:\\Users\\ehoji\\AppData\\Local\\Temp\\escape-loot-after-compile\\compile-late-runtime.rsp",
+    "stdout_file": "C:\\Users\\masked\\AppData\\Local\\Temp\\escape-loot-after-compile\\compile-late-runtime.txt",
+    "response_file": "C:\\Users\\masked\\AppData\\Local\\Temp\\escape-loot-after-compile\\compile-late-runtime.rsp",
     "artifact_sha256": "2A36F5AD8ABF2A0F86FBCDA116753522B1F3B15B86F12505345117ECCA3EB98F"
   },
   "limitations": [

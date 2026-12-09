@@ -27,7 +27,7 @@ namespace Escape.EditorTools.ClinicMoodTrial
     public static class StageAClinicMoodTrialValidation
     {
         const string Key = "Escape.ClinicMoodTrial.Validation.20261030";
-        const string Record = "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/a-map-clinic-reclaimed-mood-trial";
+        const string Record = "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/a-map-clinic-reclaimed-mood-trial";
         const string PostUiSubfolder = "rounds/post_ui_checkpoint";
         static bool IsPostUiCheckpoint => SessionState.GetBool(Key + ".PostUiCheckpoint", false);
         static string CurrentRecord => IsPostUiCheckpoint

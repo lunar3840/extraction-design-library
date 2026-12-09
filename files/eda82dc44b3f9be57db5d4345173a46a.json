@@ -4,7 +4,7 @@
     "startedUtc": "2026-10-29T22:52:11.9643632Z",
     "completedUtc": "2026-10-29T22:52:26.0434764Z",
     "error": "",
-    "poseFile": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/POSES.json",
+    "poseFile": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/POSES.json",
     "scene": "Assets/Escape/Scenes/StageA_Relay_Blockout_v08.unity",
     "expected": 6,
     "captured": 6,
@@ -21,7 +21,7 @@
     "rows": [
         {
             "id": "clinic_north_reveal",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_north_reveal.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_north_reveal.png",
             "captureUtc": "2026-10-29T22:52:14.8587005Z",
             "blocker": "CLINIC_Shell_renderOpaque",
             "sourceShaders": "Hidden/Escape/BuildingV33LocalReveal",
@@ -78,7 +78,7 @@
         },
         {
             "id": "clinic_north_reveal_restored",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_north_reveal_restored.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_north_reveal_restored.png",
             "captureUtc": "2026-10-29T22:52:17.0652297Z",
             "blocker": "",
             "sourceShaders": "Escape/BuildingD09/WeatheredLit,Escape/Environment/Weathered Lit",
@@ -135,7 +135,7 @@
         },
         {
             "id": "clinic_true_exterior",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_true_exterior.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_clinic_true_exterior.png",
             "captureUtc": "2026-10-29T22:52:19.2707980Z",
             "blocker": "",
             "sourceShaders": "Escape/BuildingD09/WeatheredLit,Escape/Environment/Weathered Lit",
@@ -192,7 +192,7 @@
         },
         {
             "id": "remote_w05_control",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_remote_w05_control.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_remote_w05_control.png",
             "captureUtc": "2026-10-29T22:52:21.7208209Z",
             "blocker": "RoomPartition_1__Collision",
             "sourceShaders": "Escape/BuildingD09/WeatheredLit,Escape/Environment/Weathered Lit",
@@ -249,7 +249,7 @@
         },
         {
             "id": "remote_bridge_control",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_remote_bridge_control.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_remote_bridge_control.png",
             "captureUtc": "2026-10-29T22:52:23.8838966Z",
             "blocker": "",
             "sourceShaders": "Escape/BuildingD09/WeatheredLit,Escape/Environment/Weathered Lit",
@@ -306,7 +306,7 @@
         },
         {
             "id": "HALL1_control",
-            "png": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_HALL1_control.png",
+            "png": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/soft-area-occlusion/staging/geometry_evidence/clinic_validation/captures/clinic_after06\\current_HALL1_control.png",
             "captureUtc": "2026-10-29T22:52:26.0323413Z",
             "blocker": "",
             "sourceShaders": "Escape/BuildingD09/WeatheredLit,Escape/Environment/Weathered Lit",

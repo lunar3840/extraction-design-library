@@ -1,4 +1,4 @@
-PASS save path is isolated StageMapPreview temporary storage: C:\Users\ehoji\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\59a1fceee8874930bae6da7188d4d27b\slot-1.json
+PASS save path is isolated StageMapPreview temporary storage: C:\Users\masked\AppData\Local\Temp\DefaultCompany\escape\StageMapPreview\59a1fceee8874930bae6da7188d4d27b\slot-1.json
 PASS actual first departure created exactly50 authored farming containers
 PASS an actual selected N2/N3/N4 boss exists in this departure
 PASS HALL overhaul is a mapped Edel safe

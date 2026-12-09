@@ -1,5 +1,5 @@
 {
-  "master": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-02\\S4_Edel_Fitted\\Edel_S4_Fitting_Master_r14.blend",
+  "master": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-02\\S4_Edel_Fitted\\Edel_S4_Fitting_Master_r14.blend",
   "original_source_preserve_volume_retained_in_master": true,
   "native_body_coverage_counts": {
     "original_polygons": 45631,
@@ -136,15 +136,15 @@
   ],
   "input_sha256_after": [
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\equipment-fitting-20261102\\Edel_BASE.blend",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\work\\equipment-fitting-20261102\\Edel_BASE.blend",
       "sha256": "b315833e6a6ef5b86bd13499f85570aa9b7d46cd6b3eaf6827e20fe49d0b5c31"
     },
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-10-30\\Edel_Serin_Equipment_Art_Handoff\\01_MODELS\\Edel\\AUTHORING\\Edel_ImportReady.blend",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-10-30\\Edel_Serin_Equipment_Art_Handoff\\01_MODELS\\Edel\\AUTHORING\\Edel_ImportReady.blend",
       "sha256": "d57e7f6c0b1c4d8c67a7a08e05d0353a8a9701889a746e5f4433273d6696e64e"
     },
     {
-      "path": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-02\\S4_Tripo_Multiview_Pilot\\Source\\S4_Maintenance_Multiview_Textured_r1.glb",
+      "path": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\handoffs\\2026-11-02\\S4_Tripo_Multiview_Pilot\\Source\\S4_Maintenance_Multiview_Textured_r1.glb",
       "sha256": "be5aea91f2f8254d214ea08e3feb3aa57fd9e1461cf8d4ea11296aeb027ae903"
     }
   ],

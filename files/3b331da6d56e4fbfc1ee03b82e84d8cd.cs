@@ -16,7 +16,7 @@ namespace Escape.EditorTools.ClinicMoodTrial
     public static class ClinicMoodTrialBridge
     {
         const string RequestPath = "Library/ClinicMoodTrial20261030.request";
-        const string Record = "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/a-map-clinic-reclaimed-mood-trial";
+        const string Record = "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-30/a-map-clinic-reclaimed-mood-trial";
         [Serializable] sealed class Command { public string command, id, tag; }
         static ClinicMoodTrialBridge() { EditorApplication.update += Poll; }
         static void Poll()

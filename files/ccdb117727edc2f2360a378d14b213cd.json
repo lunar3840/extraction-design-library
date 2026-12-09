@@ -1,6 +1,6 @@
 {
   "schema": "A_MAP_UNITY_MATERIAL_REGION_COMPARISON_1",
-  "actualSource": "C:\\Users\\ehoji\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-28\\a-map-blender-environment-expansion\\main\\ACTUAL_MATERIAL_REGIONS_639287281727982502.json",
+  "actualSource": "C:\\Users\\masked\\OneDrive\\문서\\ChatGPT\\익스트랙션\\outputs\\change_records\\2026-10-28\\a-map-blender-environment-expansion\\main\\ACTUAL_MATERIAL_REGIONS_639287281727982502.json",
   "actualSourceSHA256": "134e08f5f2f51766b558603c462930418aafc932b77c02cd4a5693c5dee17b2c",
   "expectedSourceSHA256": "73e0759e0eeaf214b0479db27fd17bba6f82a34b4c638b1298d380a4116cf85a",
   "rendererObjects": 271,

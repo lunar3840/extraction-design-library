@@ -2,11 +2,11 @@
     "attempt": "unity_attempt_05",
     "sources": [
         {
-            "path": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-14/a-map-irregular-damage-d10/blender/fractures_v01/D10_FRACTURES.json",
+            "path": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-14/a-map-irregular-damage-d10/blender/fractures_v01/D10_FRACTURES.json",
             "sha256": "3B2600016F90AB794FD54DF31309B2B43350F0F67CBB20B12E15095098A8DBF3"
         },
         {
-            "path": "C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-14/a-map-irregular-damage-d10/blender/surfaces_v01/D10_SURFACE_DETAILS.json",
+            "path": "C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-14/a-map-irregular-damage-d10/blender/surfaces_v01/D10_SURFACE_DETAILS.json",
             "sha256": "DB1598CB683A288634A1C22AA41A0506C2A62E8A1F853FF2C8D2F410E4BF8132"
         }
     ],

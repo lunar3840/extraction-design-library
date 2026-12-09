@@ -10,7 +10,7 @@ view=GameView #397834 position=(x:8.00, y:86.67, width:1584.00, height:778.67) t
 page=Title
 location=
 panel=-1
-save=C:/Users/ehoji/AppData/LocalLow/DefaultCompany/escape\EscapeMigration\SystemsLab
+save=C:/Users/masked/AppData/LocalLow/DefaultCompany/escape\EscapeMigration\SystemsLab
 position=(0.00, 0.05, -2.60)
 inventory=False
 medicalWheelOpen=False

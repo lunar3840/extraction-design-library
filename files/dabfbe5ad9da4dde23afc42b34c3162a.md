@@ -1,6 +1,6 @@
 ---
 library_verified_at: 2026-11-20T01:55:59.055Z
-library_publish_url: https://extraction-design-library-ehoji.ehojin0415.chatgpt.site/#outputs%2Fchange_records%2F2026-11-09%2Fscenario-recovered-serin%2FCHANGE_RECORD.md
+library_publish_url: https://extraction-design-library-masked.masked-id.chatgpt.site/#outputs%2Fchange_records%2F2026-11-09%2Fscenario-recovered-serin%2FCHANGE_RECORD.md
 library_ready: true
 library_topic_id: topic:chat/6a9cfb2c-d738-83e8-92f4-a2f5fee2435f
 library_category: 캐릭터

@@ -13,7 +13,7 @@ D06_RoofWaterTank_Ground_EN2 source=IndustrialSilo map=(57.00,126.00) size=(2.20
 D06_TurbineCradle_Y01 source=IndustrialTurbine map=(253.00,293.00) size=(2.10, 2.40, 5.00) bottomOffset=0.00 newMeshCollider=True
 D06_MachinePowerCoupler_PC source=RustedIndustrialMachine map=(446.00,113.00) size=(1.80, 3.30, 1.80) bottomOffset=0.00 newMeshCollider=True
 D06_ReclamationBasin_NorthBank source=ConcreteDrainageTrough map=(385.00,282.00) size=(3.30, 1.20, 6.00) bottomOffset=0.00 newMeshCollider=True
-RENDERER_ALLOWLIST=C:/Users/ehoji/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-12/a-map-tripo-assembly-d06/RENDERER_ALLOWLIST.txt
+RENDERER_ALLOWLIST=C:/Users/masked/OneDrive/문서/ChatGPT/익스트랙션/outputs/change_records/2026-10-12/a-map-tripo-assembly-d06/RENDERER_ALLOWLIST.txt
 DISABLED_RENDERER=EnclosuresV33_ConnectedFacilities/Boundaries/CN_W5/CN_W5_1_3/Wall
 DISABLED_RENDERER=EnclosuresV33_ConnectedFacilities/Boundaries/SC_W2/SC_W2_1_8/Wall
 DISABLED_RENDERER=EnclosuresV33_ConnectedFacilities/Boundaries/SC_W3/SC_W3_1_0/Wall
